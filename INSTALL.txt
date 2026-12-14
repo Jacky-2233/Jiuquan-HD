@@ -1,5 +1,8 @@
 Jiuquan HD • 酒泉高清发射场
-Scenery for Kerbal Space Program 1.12.5  /  v1.5
+Scenery for Kerbal Space Program 1.12.5  /  v1.5.1
+
+Upgrading from 1.5 / 升级说明
+Only GameData/JSLC921/JSLC921Tower.mu changed. 从 1.5 升级只需替换这一个模型文件。
 
 Requirements
 Install Sol for full-size Earth, ModuleManager, Kerbal Konstructs and their dependencies. Tested with Kerbal Konstructs 1.12.3.0. KIU is optional. The pictured rocket and mobile platform are separate assets.
@@ -11,12 +14,12 @@ Install
 
 In flight, exit the Kerbal Konstructs editor to use the switches.
 • Hall — click the small lit double door below the vertical inscription. The upper panels rise and the lower doors slide sideways. Click again after about 10 seconds.
-• Tower — face the opening and click the double door under the white light on the lower right gallery. The six inner plates lift first, then the eight outer panels swing through 180° and the orange arms move. Click again after about 8 seconds.
+• Tower — face the opening and click the double door under the white light on the lower right gallery. The six inner plates lie flat when closed. They lift first, then the eight outer panels swing through 180° and the orange arms move. Click again after about 8 seconds.
 
 Scenery animations are visual. Leave clearance for your own vehicle. Moving surfaces do not have full walkable collision. This is an artistic interpretation of the main complex. Lighting, terrain and scatter vary with game settings. To uninstall, recover affected vessels, choose another site, quit KSP and remove this release's two folders. Keep JSLC921 if other scenery uses it.
 
 安装和操作
 需要 KSP 1.12.5、Sol 实尺地球、ModuleManager、Kerbal Konstructs 及其依赖。可选安装 KIU。宣传图中的载具及移动平台未附带。
 关闭游戏，将包内 GameData 合并到 KSP 根目录。确认 GameData 下直接包含 JiuquanHD 和 JSLC921。重新启动后在 VAB 的 Kerbal Konstructs 列表选 Jiuquan HD。请留意与旧版手动放置的塔架重叠的问题。
-飞行场景中退出 KK 编辑模式。点击题字下方亮灯的小双门，约 10 秒完成两座厂房大门的开合。面向塔架开口，点击右下层白色灯条下的双门，约 8 秒完成翻板抬升、八组外罩转动 180° 和橙色臂展开。等动作结束再点一次复位。
+飞行场景中退出 KK 编辑模式。点击题字下方亮灯的小双门，约 10 秒完成两座厂房大门的开合。面向塔架开口，点击右下层白色灯条下的双门，约 8 秒完成翻板抬升、八组外罩转动 180° 和橙色臂展开。等动作结束再点一次复位。复位时外罩先合拢，翻板最后放平。
 本作为主场区的美术还原。活动件只做视觉演示，未提供完整的行走碰撞，请为载具留出空间。光照和地面效果会因设置及其他模组而异。卸载前回收场内载具并切换发射点，关掉游戏后移除本包两个目录。如有其他场景依赖 JSLC921，请保留该目录。

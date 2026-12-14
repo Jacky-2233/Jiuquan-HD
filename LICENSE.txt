@@ -1,4 +1,4 @@
-Jiuquan HD 1.5 • Rights and attribution / 授权与署名
+Jiuquan HD 1.5.1 • Rights and attribution / 授权与署名
 
 All rights reserved for original contributions, except where otherwise noted.
 This release is provided for personal use in Kerbal Space Program. Third-party material remains subject to its original terms. The project's publication of the adapted tower does not grant permission to redistribute that work independently.

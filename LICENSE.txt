@@ -1,0 +1,27 @@
+Jiuquan HD 1.5 • Rights and attribution / 授权与署名
+
+All rights reserved for original contributions, except where otherwise noted.
+This release is provided for personal use in Kerbal Space Program. Third-party material remains subject to its original terms. The project's publication of the adapted tower does not grant permission to redistribute that work independently.
+本项目原创部分保留所有权利，另有说明的除外。此版本供玩家在 KSP 中安装使用，第三方素材保留各自的许可。塔架的发布授权不自动授予他人再次分发该模型的权利。
+
+• Project / 项目    Jacky (Jacky-2233) · Jiuquan HD
+• Tower / 塔架    Adapted with permission from TKY2021, Modified Jiuquan Satellite Launch Center (7abTu8). Game meshes, folding panels, lighting and animations adapted for KSP.
+https://www.simplerockets.com/c/7abTu8/Modified-Jiuquan-Satellite-Launch-Center
+
+• Hall lettering / 厂房题字
+The original sign study traced and simplified the lettering in China News Service's Jiuquan Launch Center Vertical Assembly Building (9 June 2021), CC BY 4.0. The lettering and seal were later redrawn and aligned against additional photographic references. No reference photos are bundled.
+早期轮廓取自中国新闻网的影像，后续根据近景参考重描了题字和印章并调整字距。图片原件未打包。
+https://commons.wikimedia.org/wiki/File:Jiuquan_Launch_Center_Vertical_Assembly_Building.png
+https://creativecommons.org/licenses/by/4.0/
+https://kevinjamesng.com/2023/05/22/cnsa-chinanationalspaceadministration-%E5%9B%BD%E5%AE%B6%E8%88%AA%E5%A4%A9%E5%B1%80-bri-may2023-%E9%85%92%E6%B3%89%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E4%B8%AD%E5%BF%83jiuquansatellitelaunch-2/
+https://kevinjamesng.com/2024/04/17/cnsa-chinanationalspaceadministration-%E5%9B%BD%E5%AE%B6%E8%88%AA%E5%A4%A9%E5%B1%80-bri-april2024-%E9%85%92%E6%B3%89%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E4%B8%AD%E5%BF%83-jiuquansatellitelaun-2/
+
+• Materials / 材质    Poly Haven. Ground and building textures remixed and baked for the scene.
+https://polyhaven.com/a/gravel_ground_01
+https://polyhaven.com/a/concrete
+https://polyhaven.com/a/dry_ground_01
+https://polyhaven.com/a/aerial_rocks_02
+
+• Tools and references / 工具与参考
+io_object_mu for MU import and export. CMSP provided layout reference. This archive excludes CMSP tiles, game files, KIU vehicles and dependencies. Promotional renders show a separate KIU vehicle by the KIU authors.
+https://github.com/taniwha/io_object_mu

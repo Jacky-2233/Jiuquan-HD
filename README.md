@@ -2,11 +2,17 @@
 
 [Download v1.5](https://spacedock.info/mod/4968/Jiuquan%20HD/download/1.5) · [Interactive gallery](https://jacky-2233.github.io/Jiuquan-HD/#en) · [中文宣传页](https://jacky-2233.github.io/Jiuquan-HD/#zh) · [SpaceDock](https://spacedock.info/mod/4968/Jiuquan%20HD)
 
-![Jiuquan at night, Blender render](docs/media/hero.jpg)
+![Jiuquan at night, Blender render](docs/media/hero-180.jpg)
 
 **Kerbal Space Program 1.12.5 · Sol Earth · Kerbal Konstructs**
 
 Cross the Gobi along the tree-lined road between two moving landmarks. The twin assembly hall opens in sixteen sections. At the other end, six inner plates fold up before eight blue panels swing through 180°. [Watch the overhead animation](docs/media/swing.mp4).
+
+### KIU · Long March 2F and Shenzhou
+
+The pictured vehicle is a separate real-scale KIU craft. Install [KCLV](https://spacedock.info/mod/3143/KCLV%20%28KIU%20Chinese%20Launch%20Vehicle%20Pack%29) for the CZ-2F and [KCHS](https://spacedock.info/mod/3144/KCHS%20%28KIU%20Chinese%20Human%20Spaceflight%20Pack%29) for Shenzhou. See [KIU Pack](https://github.com/Armo00/KIU-Pack) for dependencies. The tower is shown fully open, with each panel rotated 180° from its closed position.
+
+塔架按 KIU 实尺长征二号 F（KCLV）与神舟飞船（KCHS）组合制作。两包均为可选，预览中的载具需要单独安装。封面展示八组外罩各自转过 180° 的全开位置。
 
 ## Installation
 

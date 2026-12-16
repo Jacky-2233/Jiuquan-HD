@@ -2,7 +2,7 @@
 
 [Download 2.0.0](https://github.com/Jacky-2233/Jiuquan-HD/releases/download/v2.0.0/JiuquanHD-2.0.0.zip) · [SpaceDock](https://spacedock.info/mod/4968/Jiuquan%20HD) · [Gallery / 宣传页](https://jacky-2233.github.io/Jiuquan-HD/#zh) · [Changelog](CHANGELOG.md)
 
-![Jiuquan 921 · Blender](docs/media/hero-180.jpg)
+![5020 · CZ-1 and the shared mobile service tower / 长征一号与移动勤务塔](docs/media/hero-200.jpg)
 
 ## Jiuquan HD 2.0.0 · 九个工位与可动塔架
 
@@ -17,6 +17,36 @@ The expanded scene uses KIU. Without KIU, the original Jiuquan HD site remains a
 完整九工位需要 KIU。未安装 KIU 时保留原版 921 场景。长征十二号甲等四款单件载具为游戏演示，场区布局经过美术调整。
 
 Checked in Blender and with offline asset checks. In-game staging, collisions and door clicks still need confirmation. 本版已做 Blender 和文件检查，尚未在 KSP 内复验。
+
+## The shared service tower · 旧址共用勤务塔
+
+![5020 · CZ-1 | Mobile tower | 138 · FB-1](docs/media/heritage-pair-200.jpg)
+
+The rails link 5020 on the left with 138 on the right. The panorama shows both vehicles together for comparison. Load just one heritage craft at a time in KSP.
+
+左侧是 5020 的长征一号，右侧是 138 的风暴一号。全景图为跨年代组合展示。游戏中两个工位共用一座移动勤务塔，每次只载入一份旧址船档。
+
+![138 · Galleries open under the work lights / 工作灯下的回转平台](docs/media/fb1-open-200.jpg)
+
+## South complex · 载人区
+
+![921 · The eight panels at full travel / 八组外罩全开](docs/media/full.jpg)
+
+Watch the six curved plates lift before the outer panels open through 180°. On the return stroke, the panels close before the plates settle flat.
+
+开启时，六块双弧翻板先竖起，外罩再转足 180°。关闭时，外罩先合拢，最后放平翻板。
+
+## Commercial sites · 商业区
+
+![Zhuque-3 · 朱雀三号与蓝色服务塔](docs/media/zq3-200.jpg)
+
+![LandSpace assembly hall · 蓝箭厂房的主门和侧门](docs/media/assembly-200.jpg)
+
+![Long March 12A at dusk · 黄昏的长征十二号甲沙盒演示工位](docs/media/cz12a-200.jpg)
+
+[**Explore all nine pads and compare open and closed galleries / 九个工位图集与平台开合对照 ↗**](https://jacky-2233.github.io/Jiuquan-HD/#pads)
+
+_Blender renders. Lighting and terrain depend on your KSP setup. 图片为 Blender 渲染，游戏内地表和光照因设置而异。_
 
 ## Installation · 安装
 

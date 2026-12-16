@@ -1,0 +1,120 @@
+ship = JQV 12A CZ-12A
+version = 1.12.5
+description = 酒泉 12A | 长征十二号甲 | 先右键塔架选择全部避让。预制动作可绑定动作组。开局默认避让。
+type = VAB
+size = 14,75,37
+steamPublishedFileId = 0
+persistentId = 3872700808
+rot = 0,0,0,1
+missionFlag = Squad/Flags/rings
+vesselType = Probe
+PART
+{
+ part = JQ27CZ12A_3772601201
+ partName = Part
+ persistentId = 3772601201
+ pos = 0,38.825,0
+ attPos = 0,0,0
+ attPos0 = 0,38.825,0
+ rot = 0,0,0,1
+ attRot = 0,0,0,1
+ attRot0 = 0,0,0,1
+ mir = 1,1,1
+ symMethod = Radial
+ autostrutMode = Off
+ rigidAttachment = False
+ istg = 0
+ resPri = 0
+ dstg = 0
+ sidx = 0
+ sqor = 0
+ sepI = 0
+ attm = 0
+ sameVesselCollision = False
+ modCost = 0
+ modMass = 0
+ modSize = 0,0,0
+    link = JQVAB12A_3872700801
+    attN = bottom,JQVAB12A_3872700801_0|-34.6|0_0|-1|0_0|-34.6|0_0|-1|0
+ EVENTS
+ {
+ }
+ ACTIONS
+ {
+ }
+ PARTDATA
+ {
+ }
+ RESOURCE
+ {
+  name = ElectricCharge
+  amount = 600
+  maxAmount = 600
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+ RESOURCE
+ {
+  name = SolidFuel
+  amount = 850
+  maxAmount = 850
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+}
+PART
+{
+    part = JQVAB12A_3872700801
+    partName = Part
+    persistentId = 3872700801
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-38.825,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQ27CZ12A_3772601201_0|4.225|0_0|1|0_0|4.225|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+    MODULE
+    {
+        name = JQPadController
+        isEnabled = True
+        targetMask = 1
+        separated = False
+    }
+}

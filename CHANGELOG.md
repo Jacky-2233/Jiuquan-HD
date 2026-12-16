@@ -1,3 +1,17 @@
+## Jiuquan HD 2.0.0 · 九个工位与可动塔架
+
+**KSP 1.12.5 · Real-scale Sol · Kerbal Konstructs**
+
+Load a **JQV** craft in the VAB and select its matching launch site. The support travels with the craft. Right-click the base or bind the animation to an action group. The moving service tower is shared by 5020 and 138. The inner and outer structures on 921 and Zhuque-3 have separate controls.
+
+The expanded scene uses KIU. Without KIU, the original Jiuquan HD site remains available. Install the dependencies listed in INSTALL.txt before loading the examples. Back up your saved games and quit KSP before merging GameData and Ships.
+
+在 VAB 搜索 **JQV**，选择配套工位。塔架和支撑跟随船档加载，右键底座或绑定动作组控制。5020 和 138 共用移动勤务塔，921 和朱雀三号的内外层可分别开合。朱雀厂房的开关移到门框旁。新增 398 棵树、场坪照明与可选风机。
+
+完整九工位需要 KIU。未安装 KIU 时保留原版 921 场景。长征十二号甲等四款单件载具为游戏演示，场区布局经过美术调整。
+
+Checked in Blender and with offline asset checks. In-game staging, collisions and door clicks still need confirmation. 本版已做 Blender 和文件检查，尚未在 KSP 内复验。
+
 ## 1.5.1 · Hinged decks / 铰链翻板
 
 The six curved deck sections now have independent position and rotation tracks. They lie flat when the tower is closed, fold upright before the eight outer panels swing through 180°, then lower after the outer panels have closed. Use the same illuminated door. Each direction still takes about eight seconds.

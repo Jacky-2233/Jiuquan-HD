@@ -1,0 +1,121 @@
+ship = JQV 138 Feng Bao 1 Lite
+version = 1.12.5
+description = 酒泉 138 | 风暴一号 | 先右键塔架选择全部避让。预制动作可绑定动作组。开局默认避让。
+type = VAB
+size = 99,57,33
+steamPublishedFileId = 0
+persistentId = 3872700158
+rot = 0,0,0,0
+missionFlag = Squad/Flags/rings
+vesselType = Probe
+_modVersions = Scale_Redist=3.3.2|ModuleManager=4.2.3|ClickThroughBlocker=2.1.10|0Harmony=2.2.1|HarmonyInstallChecker=2.2.1|Unity.Burst.Unsafe=1.0.0|Unity.Mathematics=1.0.0|Microsoft.Extensions.FileSystemGlobbing=6.0.21|System.IO.Compression=4.6.57|System.Runtime.CompilerServices.Unsafe=4.700.20|System.Runtime=4.0.0|Unity.Burst=1.7.4|System.IO.Compression.FileSystem=4.6.57|Unity.Collections=0.8.0|Unity.Jobs=0.2.9|KSPBurst=1.7.4|SerializationFix=1.0.1|BlendshapeModelLoader=1.6.4|TexturesUnlimited=1.6.4|ToolbarControl=0.1.9|Kopernicus.Parser=1.0.0|ModularFlightIntegrator=1.2.10|KSPTextureLoader.Burst=0.0.0|SharpDX=4.2.0|SharpDX.Direct3D11=4.2.0|SharpDX.DXGI=4.2.0|KSPTextureLoader=1.0.38|Kopernicus=1.12.251|BurstPQS=1.0.29|AdvancedPQSTools=1.6.1|SolverEngines=3.13.1|AJE=2.20.0|B9PartSwitch=2.21.0|CustomPreLaunchChecks=1.8.1|KerbalKonstructs=1.12.3|BurstPQS.KerbalKonstructs=1.0.29|BurstPQS.Kopernicus=1.0.29|ParallaxContinued=1.0.0|BurstPQS.ParallaxContinued=1.0.29|EditorExtensionsRedux=3.4.7|EngineGroupController=1.0.0|UnityGUIFramework=1.0.0|Atmosphere=3.1.1|CelestialShadows=3.1.1|CityLights=3.1.1|EVEManager=3.1.1|PartFX=3.1.1|PQSManager=3.1.1|ShaderLoader=3.1.1|Terrain=3.1.1|TextureConfig=3.1.1|Utils=3.1.1|_BuildManager=3.1.1|FerramAerospaceResearch.Base=0.16.1|FerramAerospaceResearch=0.16.1|ferramGraph=1.3.0|HangerExtenderExtended=3.6.1|MechJeb2=2.15.3|MechJebLib=1.0.0|RasterPropMonitor=1.1.0|MechJebRPM=1.1.0|KerbalChangelog=1.4.2|KerbalJointReinforcement=3.8.7|DDSLoader=1.0.0|KerwisShader=0.7.0|PartMusic=1.0.0|KIU=1.0.0|Kopernicus.BurstPQS.KSCScatterMask=1.0.0|ICSharpCode.SharpZipLib=0.86.0|kOS.Safe=1.6.0|kOS=1.6.0|KSCSwitcher=2.2.0|0_MultipleModuleInPartAPI=1.0.0|KSPCommunityFixes=1.41.1|alglib=1.0.0|MechJebLibBindings=1.0.0|RealAntennas=2.12.0|RealChute=1.4.9059|ROUtils=1.2.0|RealFuels=15.16.1|RealHeat=5.1.0|RealismOverhaul=18.0.0|ROInstallChecker=1.1.0|ROLib=2.1.0|RSSTimeFormatter=1.12.0|scatterer=0.903.0|Shabby=0.4.2|SmokeScreen=2.8.14|KSPSteamCtrlr=0.0.1|TextureReplacer=4.5.3|VABOrganizer=0.0.0|VesselMover=1.12.0|Waterfall=0.11.0|Deferred=1.3.5
+PART
+{
+	part = JQFFB1_3201426001
+	partName = Part
+	persistentId = 3201426001
+	pos = 0,22.73,0
+	attPos = 0,0,0
+	attPos0 = 0,22.73,0
+	rot = 0,0,0,1
+	attRot = 0,0,0,1
+	attRot0 = 0,0,0,1
+	mir = 1,1,1
+	symMethod = Radial
+	autostrutMode = Off
+	rigidAttachment = False
+	istg = 0
+	resPri = 0
+	dstg = 0
+	sidx = 0
+	sqor = 0
+	sepI = 0
+	attm = 0
+	sameVesselCollision = False
+	modCost = 0
+	modMass = 0
+	modSize = 0,0,0
+    link = JQVAB138_3872700151
+    attN = bottom,JQVAB138_3872700151_0|-19|0_0|-1|0_0|-19|0_0|-1|0
+	EVENTS
+	{
+	}
+	ACTIONS
+	{
+	}
+	PARTDATA
+	{
+	}
+	RESOURCE
+	{
+		name = ElectricCharge
+		amount = 600
+		maxAmount = 600
+		flowState = True
+		isTweakable = True
+		hideFlow = False
+		isVisible = True
+		flowMode = Both
+	}
+	RESOURCE
+	{
+		name = SolidFuel
+		amount = 850
+		maxAmount = 850
+		flowState = True
+		isTweakable = True
+		hideFlow = False
+		isVisible = True
+		flowMode = Both
+	}
+}
+PART
+{
+    part = JQVAB138_3872700151
+    partName = Part
+    persistentId = 3872700151
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-22.73,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQFFB1_3201426001_0|3.73|0_0|1|0_0|3.73|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+    MODULE
+    {
+        name = JQPadController
+        isEnabled = True
+        targetMask = 1
+        separated = False
+    }
+}

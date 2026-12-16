@@ -1,0 +1,120 @@
+ship = JQV 120 Tianlong 2 Lite
+version = 1.12.5
+description = 酒泉 120 | 天龙二号 | 先右键塔架选择全部避让。预制动作可绑定动作组。开局默认避让。
+type = VAB
+size = 13,39,29
+steamPublishedFileId = 0
+persistentId = 3872700358
+rot = 0,0,0,0
+missionFlag = Squad/Flags/rings
+vesselType = Probe
+PART
+{
+ part = JQFTL2_3201426002
+ partName = Part
+ persistentId = 3201426002
+ pos = 0,20.82,0
+ attPos = 0,0,0
+ attPos0 = 0,20.82,0
+ rot = 0,0,0,1
+ attRot = 0,0,0,1
+ attRot0 = 0,0,0,1
+ mir = 1,1,1
+ symMethod = Radial
+ autostrutMode = Off
+ rigidAttachment = False
+ istg = 0
+ resPri = 0
+ dstg = 0
+ sidx = 0
+ sqor = 0
+ sepI = 0
+ attm = 0
+ sameVesselCollision = False
+ modCost = 0
+ modMass = 0
+ modSize = 0,0,0
+    link = JQVAB120_3872700351
+    attN = bottom,JQVAB120_3872700351_0|-16.4|0_0|-1|0_0|-16.4|0_0|-1|0
+ EVENTS
+ {
+ }
+ ACTIONS
+ {
+ }
+ PARTDATA
+ {
+ }
+ RESOURCE
+ {
+  name = ElectricCharge
+  amount = 600
+  maxAmount = 600
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+ RESOURCE
+ {
+  name = SolidFuel
+  amount = 850
+  maxAmount = 850
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+}
+PART
+{
+    part = JQVAB120_3872700351
+    partName = Part
+    persistentId = 3872700351
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-20.82,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQFTL2_3201426002_0|4.42|0_0|1|0_0|4.42|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+    MODULE
+    {
+        name = JQPadController
+        isEnabled = True
+        targetMask = 1
+        separated = False
+    }
+}

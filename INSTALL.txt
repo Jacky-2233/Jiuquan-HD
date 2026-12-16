@@ -1,25 +1,27 @@
-Jiuquan HD • 酒泉高清发射场
-Scenery for Kerbal Space Program 1.12.5  /  v1.5.1
+## Installation · 安装
 
-Upgrading from 1.5 / 升级说明
-Only GameData/JSLC921/JSLC921Tower.mu changed. 从 1.5 升级只需替换这一个模型文件。
+1. Use KSP 1.12.5 with ModuleManager, real-scale Sol, Kerbal Konstructs and their dependencies. Do not combine this setup with RealSolarSystem. For all nine sites add current KIU KCLV with the Jiuquan platforms. For Shenzhou add KCHS. The supplied multi-part craft target the real-scale RO configuration. For CZ-1 and CZ-2D install Kerwis Chinese Aerospace Pack (KCAP 1.1.3) and its RO support.
+2. Close KSP and back up your save and any local site edits. Merge GameData and Ships into the KSP root, alongside KSP_x64.exe. From 1.5.1, replace matching files. Do not mix the public release with an old local Commercial development pack. Keep Source outside GameData.
+3. Enable stock vessels to see Ships/VAB examples. With KIU, choose a matching JQV vessel and pad. The moving tower appears with the vessel. An empty pad is intentional. Without KIU the original tower switch operates at the 921 site. Only one of the two heritage example craft should be present at once.
+4. The supplied craft start with the platforms clear. Use the part menu or action groups. Select 全部避让 and wait for the motion to finish before staging. The heritage rail switch is independent. The two LandSpace hall doors each have an illuminated switch to their right. Leave the KK editor to use the switches.
+5. Optional add-ons are Textures Unlimited for surface shaders, OSSNTR for wind turbines and utility buildings, and Tundra Space Center for tree groups. These are referenced by name. Kopernicus terrain decals and the ground textures are included. Decorative moving parts do not provide walkable decks.
 
-Requirements
-Install Sol for full-size Earth, ModuleManager, Kerbal Konstructs and their dependencies. Tested with Kerbal Konstructs 1.12.3.0. KIU is optional. The pictured rocket and mobile platform are separate assets.
+安装实尺 Sol、ModuleManager、Kerbal Konstructs 及其前置。完整九工位另需 KIU 的 KCLV 与酒泉塔台资源，神舟另需 KCHS。多部件船档按 RO 实尺环境配置。长一和长二丁另装 Kerwis 1.1.3 及其 RO 支持。此配置不与 RealSolarSystem 混用。
 
-Install
-1. Close KSP. Merge the enclosed GameData folder into the KSP directory. The resulting folders should be GameData/JiuquanHD and GameData/JSLC921.
-2. Restart KSP. In the VAB, open the Kerbal Konstructs launch site selector and choose Jiuquan HD. The KSCSwitcher entry named CN - Jiuquan is a separate location.
-3. If you placed an earlier standalone tower manually, check for a duplicate before using this site.
+退出游戏并备份存档和自定义场景。把压缩包中的 GameData、Ships 合并到游戏根目录。原 1.5.1 用户覆盖同名文件，旧的本地 Commercial 开发包须分开存放。Source 留在游戏目录外。开启库存飞船显示后，在 VAB 载入下表对应船档，再选择工位。不要叠加第二个底座。两个旧工位同一时间只载入一份带移动塔的船档。
 
-In flight, exit the Kerbal Konstructs editor to use the switches.
-• Hall — click the small lit double door below the vertical inscription. The upper panels rise and the lower doors slide sideways. Click again after about 10 seconds.
-• Tower — face the opening and click the double door under the white light on the lower right gallery. The six inner plates lie flat when closed. They lift first, then the eight outer panels swing through 180° and the orange arms move. Click again after about 8 seconds.
+带 KIU 时，活动件随船档出现，空台看不到活动塔属正常现象。右键底部支撑件或绑定动作组，选择「全部避让」并等待动作完成后再分级。旧址的移动塔单独控制。退出 KK 编辑模式后，点击蓝箭两扇厂房门右侧各自的发光开关。未装 KIU 时沿用 921 塔的发光入口。活动件不提供完整步行碰撞面。
 
-Scenery animations are visual. Leave clearance for your own vehicle. Moving surfaces do not have full walkable collision. This is an artistic interpretation of the main complex. Lighting, terrain and scatter vary with game settings. To uninstall, recover affected vessels, choose another site, quit KSP and remove this release's two folders. Keep JSLC921 if other scenery uses it.
+| Site / 工位 | VAB | Vehicle / 载具 |
+|---|---|---|
+| Jiuquan HD | JQV 921 CZ-2F | KIU KCLV + KCHS |
+| Jiuquan 5020 - Dong Fang Hong 1 | JQV 5020 CZ-1 | Kerwis |
+| Jiuquan 138 - Feng Bao 1 | JQV 138 Feng Bao 1 Lite | Sandbox / 单件 |
+| Jiuquan 9401 - SLS-2 | JQV 9401 CZ-2D | Kerwis |
+| Jiuquan Commercial ZQ-2 | JQV ZQ2 Zhuque-2 | KIU |
+| Jiuquan Commercial ZQ-3 | JQV ZQ3 Zhuque-3 | KIU |
+| Jiuquan LC-120 - TL-2 | JQV 120 Tianlong 2 Lite | Sandbox / 单件 |
+| Jiuquan Dongfeng - Lijian 1 | JQV LJ1 Lijian 1 Lite | Sandbox / 单件 |
+| Jiuquan Commercial - CZ-12A | JQV 12A CZ-12A | Sandbox / 单件 |
 
-安装和操作
-需要 KSP 1.12.5、Sol 实尺地球、ModuleManager、Kerbal Konstructs 及其依赖。可选安装 KIU。宣传图中的载具及移动平台未附带。
-关闭游戏，将包内 GameData 合并到 KSP 根目录。确认 GameData 下直接包含 JiuquanHD 和 JSLC921。重新启动后在 VAB 的 Kerbal Konstructs 列表选 Jiuquan HD。请留意与旧版手动放置的塔架重叠的问题。
-飞行场景中退出 KK 编辑模式。点击题字下方亮灯的小双门，约 10 秒完成两座厂房大门的开合。面向塔架开口，点击右下层白色灯条下的双门，约 8 秒完成翻板抬升、八组外罩转动 180° 和橙色臂展开。等动作结束再点一次复位。复位时外罩先合拢，翻板最后放平。
-本作为主场区的美术还原。活动件只做视觉演示，未提供完整的行走碰撞，请为载具留出空间。光照和地面效果会因设置及其他模组而异。卸载前回收场内载具并切换发射点，关掉游戏后移除本包两个目录。如有其他场景依赖 JSLC921，请保留该目录。
+[KIU](https://github.com/Armo00/KIU-Pack) · [KCLV](https://spacedock.info/mod/3143) · [KCHS](https://spacedock.info/mod/3144) · [Kerwis](https://spacedock.info/mod/2867) · [Credits / 署名](LICENSE.txt)

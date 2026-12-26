@@ -7,4 +7,99 @@ button,a{font:inherit;cursor:pointer;color:inherit;text-decoration:none}button{b
 @media(max-width:1050px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .copy{max-width:52%}.hero img{left:19%}.hero:after{background:linear-gradient(90deg,#06101e 19%,#06101edc 33%,transparent 68%),linear-gradient(0deg,#08101a,transparent 25%)}.hero{min-height:680px}.hero h1{font-size:78px}.section{padding:72px 0}.hero .over{font-size:11px}.primary,.second{padding-inline:18px}.cta{gap:10px}.intro{font-size:16px}.steps li{grid-template-columns:6% 30% 1fr}}
 @media(max-width:760px){nav{height:65px;gap:19px}.mark{font-size:14px;gap:7px;letter-spacing:1px}.mark svg{width:27px}.navitems{font-size:13px;gap:18px}.navitems a:nth-child(3){display:none}.wrap{width:89%}.hero{align-items:end;min-height:0;padding:0;display:block}.hero .wrap{padding-block:clamp(345px,94vw,500px) 48px}.hero img{left:0;top:0;width:100%;height:clamp(410px,109vw,590px);object-position:51% 40%}.hero:after{background:linear-gradient(0deg,#08101a,rgba(8,16,26,.92) 14%,transparent 35%);height:clamp(410px,109vw,590px)}.hero .copy{max-width:100%}.hero h1{font-size:64px;margin:12px 0 17px}.hero .subtitle{font-size:24px}.hero .intro{margin:10px 0 23px}.stamp{display:none}.hero .over{font-size:11px;letter-spacing:.08em}.sectionhead{display:block;margin-bottom:25px}.sectionhead p{max-width:none;margin-top:14px;font-size:15px}.section{padding:48px 0}.grid,.pair{gap:28px 16px}.steps li{grid-template-columns:33px 1fr;gap:12px 0}.steps li div{grid-column:2;min-width:0}.steps p{font-size:15px}.filter{gap:21px}.controls{gap:12px}.timeline{gap:1px 18px;justify-content:flex-start}.timeline button{font-size:13px;padding:6px 0}.aside{flex-wrap:wrap}.aside details[open]{width:100%}.aside video{width:100%}.cta{gap:12px}.steps code{max-width:100%}.primary,.second{font-size:15px}.meta{font-size:12px}.cap{margin-top:12px}footer span{width:100%}}
 @media(max-width:570px){.grid,.pair{grid-template-columns:1fr}.navitems a:nth-child(1){display:none}.controls button{font-size:14px}.filter{gap:18px}#period{font-size:13px;padding-inline:8px}.navitems{gap:15px}#language{min-width:37px;font-size:13px;padding-inline:6px}nav{gap:14px}.hero img{object-position:53% 40%}.primary,.second{padding-inline:16px}.primary{gap:12px}.hero .copy{position:relative;z-index:1}.hero h1{font-size:60px}.aside summary{font-size:14px}}
-@media(max-width:374px){.navitems a:nth-child(2){display:none}.cta{gap:7px}.primary,.second{padding-inline:11px}.hero .over{letter-spacing:0}.hero .subtitle{font-size:21px}.hero h1{font-size:53px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:374px){.navitems a:nth-child(4){display:none}.cta{gap:7px}.primary,.second{padding-inline:11px}.hero .over{letter-spacing:0}.hero .subtitle{font-size:21px}.hero h1{font-size:53px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* District locator. The terrain covers 78 × 52 km. Crop both margins equally on narrow screens. */
+#map{scroll-margin-top:18px}
+.locator{display:grid;grid-template-columns:56fr 44fr;overflow:hidden;border-radius:4px;background:#0f1d2b;border:1px solid var(--rule)}
+.atlas{position:relative;isolation:isolate;overflow:hidden;min-height:344px;container-type:inline-size;background:#102230}
+.terrain{position:absolute;aspect-ratio:1.5;top:50%;left:50%;transform:translate(-50%,-50%);background:#112735 url("media/relief-203.webp") center/100% 100%;height:100%;width:auto}
+.bearings{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+.compass,.bar,.km{position:absolute;font:500 12px/1.1 Consolas,monospace;color:#d7e8ef;pointer-events:none}
+.compass{display:grid;justify-items:center;gap:5px;left:5%;top:6%;font-weight:600}
+.bar{top:7%;right:5%;width:12.82051%;text-align:center}
+.bar:after{display:block;content:"";border:solid;border-width:0 1px 2px;height:5px;margin-top:2px}
+.km{padding:4px 6px;letter-spacing:.01em;background:#0a1c29db;border-radius:2px;transform:translate(-50%,-50%)}
+.k-north{left:40.773%;top:50.863%}.k-east{left:49.73%;top:74.38%}
+.district{position:absolute;top:var(--y);left:var(--x);color:#eaf5ff;z-index:1}
+.locator button{touch-action:manipulation}
+.pin{position:absolute;left:0;top:0;width:44px;height:44px;transform:translate(-50%,-50%);display:grid;place-items:center}
+.pin:before,.pin:after{content:"";position:absolute;border-radius:50%}
+.pin:before{width:18px;height:18px;border:1.5px solid currentColor;background:#071724ab}
+.pin:after{width:8px;height:8px;background:currentColor}
+.sign{position:absolute;left:23px;top:0;transform:translateY(-48%);width:max-content;text-shadow:0 1px 5px #071625}
+.area{display:block;font-size:clamp(16px,3.2cqw,22px);line-height:1.3;font-weight:600;min-height:31px;text-align:left;letter-spacing:.01em;text-shadow:inherit}
+.codes{display:flex;gap:5px;margin-top:4px}
+.codes button{font:600 14px/1.15 "Cascadia Mono",Consolas,monospace;min-height:32px;min-width:42px;padding:4px 8px;background:#0a1b29e6;color:#d8eaf5;border:1px solid #8eb0c266;border-radius:3px}
+.district[data-area=east] .codes{display:grid;grid-template-columns:1fr auto}
+.district.picked .area,.district.picked .pin,.district .pin:hover,.district .area:hover{color:var(--gold)}
+.district.picked .pin:before{width:25px;height:25px;box-shadow:0 0 0 7px #ffbe6a1a,0 0 21px #ffb65e7a}
+.district.picked .pin:after{width:11px;height:11px}
+.codes button:hover,.codes button:focus-visible{color:var(--gold);border-color:var(--gold)}
+.codes button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#0c1c27}
+.atlas button:focus-visible{outline-offset:1px}
+.station{display:flex;flex-direction:column;min-width:0;border-left:1px solid #4b65784d}
+#map-zoom{position:relative;display:block;width:100%;flex:auto;min-height:0;cursor:zoom-in;background:#091725;overflow:hidden}
+#map-photo{object-fit:contain;height:100%;position:absolute;inset:0}
+#map-zoom:before{content:"";display:block;padding-top:56.25%}
+#map-zoom svg{padding:5px;border-radius:2px;background:#06101e9c;position:absolute;top:13px;right:13px;box-sizing:content-box}
+#map-zoom:focus-visible{outline-offset:-3px}
+.spec{padding:18px 25px 21px}
+.map-name{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.map-name h3{font-size:clamp(19px,1.55vw,24px);font-weight:600}
+#map-count{color:var(--gold);white-space:nowrap;text-align:right;font-size:12px}
+.spec p{display:flex;align-items:baseline;overflow-wrap:anywhere;color:#c0d0df;font-size:14px;line-height:1.65}
+.spec p .id{min-width:42px;color:#9cb5c6}
+.map-foot{display:flex;justify-content:space-between;gap:4px 20px;flex-wrap:wrap;color:#a4b6c5;margin:10px 0 25px;font-size:12px;align-items:center}
+.map-foot small{font-size:inherit}
+@media(min-width:901px){.atlas{aspect-ratio:1.5;align-self:center;width:100%;min-height:0}.locator{align-items:center}.station{align-self:stretch}.spec{flex:auto;display:grid;align-content:center}#map-zoom{flex:none}}
+@container(max-width:585px){
+ .codes{gap:4px;margin-top:3px}.codes button{font-size:13px;min-height:30px;padding:4px 6px;min-width:40px}.sign{left:20px}.area{min-height:26px}
+ .district[data-area=east] .sign{transform:translateY(-62%)}
+}
+@media(max-width:900px){
+ .locator{grid-template-columns:1fr}
+ .atlas{aspect-ratio:1.5;width:100%;min-height:0}
+ .station{display:grid;grid-template-columns:37% 63%;border-left:0;border-top:1px solid var(--rule)}
+ .spec{align-self:center;padding:15px 20px}
+ .map-name h3{font-size:19px}
+ #map-zoom svg{width:18px;height:18px;top:7px;right:7px}
+}
+@media(max-width:600px){
+ .atlas{aspect-ratio:1.08}
+ .bar{width:17.80627%}
+ .station{grid-template-columns:1fr}
+ .spec{padding:14px 15px 16px}
+ .spec p{font-size:13px}
+ .map-name{margin-bottom:5px}
+ .map-name h3{font-size:18px}
+ .map-foot{font-size:11px}
+}
+@container(max-width:473px){
+ .area{font-size:16px}.sign{left:17px}
+ .codes button{min-width:40px;font-size:13px;padding-inline:5px;min-height:32px}
+ .district[data-area=east] .sign{left:0;top:-18px;transform:translate(-30%,-100%)}
+ .district[data-area=north] .sign{left:auto;right:19px;transform:translateY(-40%)}
+ .district[data-area=north] .area{margin-left:auto}
+ .compass{left:auto;right:6%}
+ .district[data-area=south] .sign{transform:translateY(-55%)}
+
+ .k-north{top:45%;left:40.9%}.k-east{top:73%;left:50.85%}
+ .bar{top:auto;bottom:5%;left:5%}
+ .km,.bar,.compass{font-size:11px}.km{padding:3px}
+ .district.picked .pin:before{width:20px;height:20px}
+}
+@container(max-width:325px){
+ .codes button{font-size:12px;min-width:33px;padding-inline:4px;min-height:28px}
+ .area{font-size:14px;min-height:23px}.sign{left:15px}.district[data-area=north] .sign{right:16px}
+ .district[data-area=east] .sign{transform:translate(-30%,-100%);top:-15px}
+ .km{font-size:10px}.k-north{top:44%}.k-east{top:70%}
+}
+
+@media(min-width:494px) and (max-width:600px){.atlas{aspect-ratio:1.22}.bar{width:15.763%}}
+@media(min-width:901px) and (max-width:1100px){
+ .spec{padding:13px 16px}.spec p{font-size:13px}.map-name h3{font-size:18px}
+ .map-name{margin-bottom:5px}
+}
+@media(min-width:901px){.atlas{align-self:stretch;min-height:100%}}
+@media(max-width:378px){#map-heading{font-size:clamp(25px,8vw,30px)}}
+@container(min-width:474px) and (max-width:550px){.district[data-area=south] .sign{transform:translateY(-56%)}}

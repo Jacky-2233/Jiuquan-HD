@@ -19,20 +19,62 @@ function translate(){
   t.alt=en?t.dataset.alt:t.dataset.cn
  }
  syncPeriod()
+ updateLocator()
 }
 language.onclick=()=>{en=!en;translate()}
 addEventListener('hashchange',()=>{if(['#en','#zh'].includes(location.hash)){en=location.hash==='#en';translate()}})
-translate()
-for (const b of $$('[data-group]'))b.onclick=()=>{
- for(const s of $$('[data-group]'))s.setAttribute('aria-pressed',String(b===s))
- for(const c of $$('.card'))c.hidden=b.dataset.group!=='all'&&c.dataset.zone!==b.dataset.group
+// Read the same KK names, craft and daylight variants as the gallery.
+const siteCards = $$('#sites .card')
+const zones = $$('.district')
+const viewButtons = $$('[data-group]')
+const zoomMap = $('#map-zoom')
+let selectedSite = siteCards[0]
+function updateLocator() {
+ const img = selectedSite.querySelector('img')
+ const photo = $('#map-photo')
+ if (photo.src !== img.src) photo.src = img.src
+ photo.alt = img.alt
+ zoomMap.setAttribute('aria-label', (en?'Enlarge ':'查看大图 ') + img.alt)
+ $('#map-title').textContent = img.alt
+ $('#map-count').textContent = String(siteCards.indexOf(selectedSite)+1).padStart(2,'0') + ' / 09'
+ const data = selectedSite.querySelectorAll('figcaption p')
+ $('#map-kk').textContent = data[0].lastChild.textContent
+ $('#map-vab').textContent = data[1].lastChild.textContent
+ for (const zone of zones) {
+   const on = zone.dataset.area === selectedSite.dataset.zone
+   zone.classList.toggle('picked',on)
+   const area = zone.querySelector('.area')
+   const pin = zone.querySelector('.pin')
+   pin.setAttribute('aria-label',area.textContent)
+   for (const b of [area,pin]) b.setAttribute('aria-pressed',String(on))
+ }
+ for (const btn of $$('.codes button')) {
+   const card = document.getElementById(btn.dataset.site)
+   btn.setAttribute('aria-pressed',String(card===selectedSite))
+   btn.setAttribute('aria-label',card.querySelector('img').alt)
+   btn.title=btn.getAttribute('aria-label')
+ }
 }
+function visitDistrict(group, site) {
+ for (const b of viewButtons) b.setAttribute('aria-pressed',String(b.dataset.group===group))
+ for (const c of siteCards) c.hidden = group!=='all' && c.dataset.zone!==group
+ selectedSite = site || (selectedSite.hidden ? siteCards.find(c=>!c.hidden) : selectedSite)
+ updateLocator()
+}
+for (const b of viewButtons) b.onclick=()=>visitDistrict(b.dataset.group)
+for (const zone of zones) zone.addEventListener('click',e=>{
+ const btn = e.target.closest('button')
+ if (btn) visitDistrict(zone.dataset.area,btn.dataset.site ? document.getElementById(btn.dataset.site) : null)
+})
+zoomMap.onclick=()=>selectedSite.querySelector('.open').click()
+translate()
 period.onclick=()=>{
  day=!day
  for(const img of $$('.card img')){
    img.src=img.dataset[day?'day':'night']
  }
  syncPeriod()
+ updateLocator()
 }
 for(const s of $$('[data-time]'))s.onclick=()=>{
  const seek=()=>{film.currentTime=Number(s.dataset.time)}

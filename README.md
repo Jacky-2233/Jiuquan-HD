@@ -2,7 +2,7 @@
 
 # 酒泉 HD 2.0.3 · Jiuquan HD
 
-[**夜景短片 · Film**](https://jacky-2233.github.io/Jiuquan-HD/#motion)　[**九个工位 · Gallery**](https://jacky-2233.github.io/Jiuquan-HD/#pads)　[**安装说明 · Installation**](https://github.com/Jacky-2233/Jiuquan-HD/blob/v2.0.3/INSTALL.txt)
+[**夜景短片 · Film**](https://jacky-2233.github.io/Jiuquan-HD/#motion)　[**工位地图 · Map**](https://jacky-2233.github.io/Jiuquan-HD/#map)　[**九个工位 · Gallery**](https://jacky-2233.github.io/Jiuquan-HD/#pads)　[**安装说明 · Installation**](https://github.com/Jacky-2233/Jiuquan-HD/blob/v2.0.3/INSTALL.txt)
 
 ![长二 F 与 921 发射塔夜景 · Long March 2F at dusk](https://raw.githubusercontent.com/Jacky-2233/Jiuquan-HD/v2.0.3/docs/media/921-203.jpg)
 
@@ -19,6 +19,10 @@ Seven optional Fleet HD craft bring multipart rockets to three of the pads. The 
 ![朱雀三号与独立内外臂 · Zhuque 3 at the commercial site](https://raw.githubusercontent.com/Jacky-2233/Jiuquan-HD/v2.0.3/docs/media/zq3-203.jpg)
 
 ## 九个工位怎么选 · Choose a pad
+
+[![酒泉 HD 三个场区与九个工位，点击查看交互地图 · Jiuquan HD districts and pads](https://raw.githubusercontent.com/Jacky-2233/Jiuquan-HD/main/docs/media/jiuquan-map-203.jpg)](https://jacky-2233.github.io/Jiuquan-HD/#map)
+
+[打开交互地图 · Explore the map](https://jacky-2233.github.io/Jiuquan-HD/#map)　[地形底图 · Relief](https://github.com/RSS-Reborn/Sol-Configs/blob/main/Sol-Configs/Credits-License.md)　Jacky-2233 / Sol / RSS · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 | 工位 · Pad | KK 发射场 · Site | VAB 船档 · Craft | 载具 · Vehicle | 控制 · Controls |
 |---|---|---|---|---|

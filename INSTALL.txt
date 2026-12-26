@@ -1,27 +1,75 @@
-## Installation · 安装
+酒泉 HD 2.0.3   /   Jiuquan HD 2.0.3
+KSP 1.12.5   ·   实尺 Sol   ·   Kerbal Konstructs
 
-1. Use KSP 1.12.5 with ModuleManager, real-scale Sol, Kerbal Konstructs and their dependencies. Do not combine this setup with RealSolarSystem. For all nine sites add current KIU KCLV with the Jiuquan platforms. For Shenzhou add KCHS. The supplied multi-part craft target the real-scale RO configuration. For CZ-1 and CZ-2D install Kerwis Chinese Aerospace Pack (KCAP 1.1.3) and its RO support.
-2. Close KSP and back up your save and any local site edits. Merge GameData and Ships into the KSP root, alongside KSP_x64.exe. From 1.5.1, replace matching files. Do not mix the public release with an old local Commercial development pack. Keep Source outside GameData.
-3. Enable stock vessels to see Ships/VAB examples. With KIU, choose a matching JQV vessel and pad. The moving tower appears with the vessel. An empty pad is intentional. Without KIU the original tower switch operates at the 921 site. Only one of the two heritage example craft should be present at once.
-4. The supplied craft start with the platforms clear. Use the part menu or action groups. Select 全部避让 and wait for the motion to finish before staging. The heritage rail switch is independent. The two LandSpace hall doors each have an illuminated switch to their right. Leave the KK editor to use the switches.
-5. Optional add-ons are Textures Unlimited for surface shaders, OSSNTR for wind turbines and utility buildings, and Tundra Space Center for tree groups. These are referenced by name. Kopernicus terrain decals and the ground textures are included. Decorative moving parts do not provide walkable decks.
+一   安装
 
-安装实尺 Sol、ModuleManager、Kerbal Konstructs 及其前置。完整九工位另需 KIU 的 KCLV 与酒泉塔台资源，神舟另需 KCHS。多部件船档按 RO 实尺环境配置。长一和长二丁另装 Kerwis 1.1.3 及其 RO 支持。此配置不与 RealSolarSystem 混用。
+1. 在独立 KSP 环境安装 ModuleManager、实尺 Sol、对应的 Sol-Textures、Kerbal Konstructs 与各自前置。请勿与 RealSolarSystem 叠装。没有 KIU 时保留 921 基础场景。
+2. 要启用全部九个工位，安装 KIU 的 KCLV 及酒泉发射台资源。神舟飞船另需 KCHS。长一和长二丁需要 Kerwis Chinese Aerospace Pack 1.1.3 及其 RO 配置。多部件示例按实尺 RO 环境制作。可选 Textures Unlimited、OSSNTR 和 Tundra Space Center。
+3. 退出 KSP，备份存档、手动调整的 KK 场景和所有同名船档。把以下旧版酒泉目录移出 GameData。备份放在 KSP 目录外，避免被游戏重复读取。
 
-退出游戏并备份存档和自定义场景。把压缩包中的 GameData、Ships 合并到游戏根目录。原 1.5.1 用户覆盖同名文件，旧的本地 Commercial 开发包须分开存放。Source 留在游戏目录外。开启库存飞船显示后，在 VAB 载入下表对应船档，再选择工位。不要叠加第二个底座。两个旧工位同一时间只载入一份带移动塔的船档。
+   JSLC921   JiuquanHD   JiuquanCommercial   JiuquanVAB
+   JiuquanFleet   JiuquanFleetPads   JiuquanNight
 
-带 KIU 时，活动件随船档出现，空台看不到活动塔属正常现象。右键底部支撑件或绑定动作组，选择「全部避让」并等待动作完成后再分级。旧址的移动塔单独控制。退出 KK 编辑模式后，点击蓝箭两扇厂房门右侧各自的发光开关。未装 KIU 时沿用 921 塔的发光入口。活动件不提供完整步行碰撞面。
+   JiuquanFleet 是主包演示载具。JiuquanFleetHD 是独立模组。如果从 SpaceDock 2.0.1 升级，请单独管理旧版 Fleet HD。请勿删除 JSI、JiuquanDev、KIU、Kerwis 或 Sol-Textures。当前包不附带这些目录。
 
-| Site / 工位 | VAB | Vehicle / 载具 |
-|---|---|---|
-| Jiuquan HD | JQV 921 CZ-2F | KIU KCLV + KCHS |
-| Jiuquan 5020 - Dong Fang Hong 1 | JQV 5020 CZ-1 | Kerwis |
-| Jiuquan 138 - Feng Bao 1 | JQV 138 Feng Bao 1 Lite | Sandbox / 单件 |
-| Jiuquan 9401 - SLS-2 | JQV 9401 CZ-2D | Kerwis |
-| Jiuquan Commercial ZQ-2 | JQV ZQ2 Zhuque-2 | KIU |
-| Jiuquan Commercial ZQ-3 | JQV ZQ3 Zhuque-3 | KIU |
-| Jiuquan LC-120 - TL-2 | JQV 120 Tianlong 2 Lite | Sandbox / 单件 |
-| Jiuquan Dongfeng - Lijian 1 | JQV LJ1 Lijian 1 Lite | Sandbox / 单件 |
-| Jiuquan Commercial - CZ-12A | JQV 12A CZ-12A | Sandbox / 单件 |
+4. 把压缩包顶层 GameData 和 Ships 合入 KSP_x64.exe 所在目录。检查 GameData/JiuquanNight/Plugins/JiuquanNight.dll 和 Ships/VAB/JQV 921 CZ-2F.craft 是否在位。出现 GameData/GameData 时请检查解压层级。Source、Optional、文档都不用放进 GameData。
+5. 可选多部件火箭请另装 Jiuquan Fleet HD 0.2.9，再将 Optional/Fleet-0.2.9/Ships 合入游戏根目录。请同时更新力箭一号底座与船档。已有的旧船请重新挂接支座，或加载随附的新船。未安装 Fleet HD 时请跳过该目录。
 
-[KIU](https://github.com/Armo00/KIU-Pack) · [KCLV](https://spacedock.info/mod/3143) · [KCHS](https://spacedock.info/mod/3144) · [Kerwis](https://spacedock.info/mod/2867) · [Credits / 署名](LICENSE.txt)
+二   选场与动作
+
+开启库存飞船显示，在沙盒模式的 VAB 搜索 JQV。按下表配对 KK 场区。示例船档已带支撑件，无需重复安装。603 在菜单中继续使用 9401 名称以兼容旧存档。
+
+| 工位 · Pad | KK 发射场 · Site | VAB 船档 · Craft | 载具 · Vehicle | 控制 · Controls |
+|---|---|---|---|---|
+| 921 | Jiuquan HD | JQV 921 CZ-2F | KIU · KCLV + KCHS | KK |
+| 603 / 9401 | Jiuquan 9401 - SLS-2 | JQV 9401 CZ-2D | Kerwis KCAP · RO | VAB |
+| LC-120 | Jiuquan LC-120 - TL-2 | JQV 120 Tianlong 2 Lite | Lite / Fleet | VAB |
+| 5020 | Jiuquan 5020 - Dong Fang Hong 1 | JQV 5020 CZ-1 | Kerwis KCAP · RO | KK |
+| 138 | Jiuquan 138 - Feng Bao 1 | JQV 138 Feng Bao 1 Lite | Lite / Fleet | KK |
+| ZQ-2 | Jiuquan Commercial ZQ-2 | JQV ZQ2 Zhuque-2 | KIU · KCLV | KK |
+| ZQ-3 | Jiuquan Commercial ZQ-3 | JQV ZQ3 Zhuque-3 | KIU · KCLV | KK |
+| LJ-1 | Jiuquan Dongfeng - Lijian 1 | JQV LJ1 Lijian 1 Lite | Lite / Fleet | VAB |
+| CZ-12A | Jiuquan Commercial - CZ-12A | JQV 12A CZ-12A | Demo | VAB |
+
+退出 KK 编辑模式后再操作场景开关。分级前先把火箭周围的机构完全移开。
+
+• 921　发光入口控制翻板和外层。打开时翻板先收起，外层随后打开。琥珀色双箭头单独控制内臂。厂房中央入口同时控制两跨门。
+• 5020、138　固定塔黄铜箭头操纵工作平台。共用勤务塔前轮架的双箭头播放 18 秒轨道动画，停稳后可反向播放。一次只使用一个老场工位。移动件不参与物理碰撞，开关仍接收点击。
+• 朱雀二号　点击塔旁发光开关。朱雀三号用琥珀色 OUT 和青色 IN 分控外层与内臂。蓝箭厂房两扇门的开关各在门框右侧。
+• 603、LC-120、力箭一号、长征十二号甲　右键底座或使用动作组。选择「全部避让」后等待动画完成。其他工位的 KK 开关需要单独操作。活动构件没有完整的步行碰撞面。
+
+三   灯光
+
+默认随场区当地日照渐变，地图视图暂停实时灯。编辑 GameData/JiuquanNight/Settings.cfg 后重启 KSP。
+maxLights 默认为 24，可设 0 到 48。建议低配置先试 8。0 仅保留发光灯罩。
+intensity 默认为 1.0，可设 0 到 2。diagnostics 默认关闭，排查问题时可临时改为 True。
+夜景短片为 Blender 演示，部分动画加速，曝光与游戏实时画面不同。
+
+English installation
+
+1. Install KSP 1.12.5, ModuleManager, real-scale Sol, matching Sol-Textures, Kerbal Konstructs and their dependencies. Keep this installation separate from RealSolarSystem. Without KIU the base 921 scenery is available.
+2. Install KIU KCLV including its Jiuquan launch pad assets for all nine launch sites. Add KCHS for Shenzhou and Kerwis KCAP 1.1.3 with its RO configuration for CZ-1 and CZ-2D. The multipart examples target a real-scale RO setup. Textures Unlimited, OSSNTR and Tundra Space Center are optional.
+3. Quit KSP. Back up saves, custom KK edits and matching craft. Move the seven Jiuquan HD folders listed above out of the game before upgrading. Keep Sol-Textures and independently installed mods. The SpaceDock 2.0.1 archive also contained JSI, JiuquanDev and a separate JiuquanFleetHD folder. Manage these separately.
+4. Merge the included GameData and Ships into the folder containing KSP_x64.exe. Keep Source and Optional outside GameData. Enable stock vessels in Sandbox and search for JQV in the VAB. Match the vessel to the exact KK name listed above.
+5. For the seven optional craft, install Jiuquan Fleet HD 0.2.9 separately and merge Optional/Fleet-0.2.9/Ships into the KSP root. Update both the Lijian 1 craft and its support. Reattach the support on older custom builds. Lite craft remain available without Fleet HD.
+
+Controls
+
+Exit KK edit mode. At 921 the lit entrance controls the hinged decks and enclosure. Use the double chevron for the inner arms. The centre entrance opens both assembly bays. At 5020 and 138 use the brass arrows on each fixed tower, then the front wheel carriage on the shared rail tower. Allow 18 seconds per rail move. Use one heritage pad at a time. The moving rail tower is visual only except for its switch.
+Use the lit switch at ZQ-2 and the OUT and IN switches at ZQ-3. Each LandSpace hall door has its own switch to the right of the opening. For the other four pads use the base part menu or action groups. Select 全部避让 and wait for the animation before staging. Operate KK controls separately. Some animated structures lack walkable collision surfaces.
+The local light cap and intensity are editable in GameData/JiuquanNight/Settings.cfg. Restart after changes. Try 8 lights on slower systems. A value of 0 keeps the emissive lenses. Map view suspends real-time lights.
+
+Optional craft by pad
+
+138       JQV Fleet 138 FB1 R5   /   FB1C R5   /   FB1 R6
+LC-120    JQV Fleet 120 TL2 R5   /   TL2C R5   /   TL2X R6
+LJ-1      JQV Fleet LJ1 R6
+
+Sol   https://github.com/RSS-Reborn/Sol-Configs/wiki
+KK    https://github.com/KSP-RO/Kerbal-Konstructs/releases
+KIU   https://github.com/Armo00/KIU-Pack
+KCLV  https://spacedock.info/mod/3143
+KCHS  https://spacedock.info/mod/3144
+KCAP  https://spacedock.info/mod/2867
+Fleet https://github.com/Jacky-2233/Jiuquan-Fleet-HD/releases/tag/v0.2.9
+Guide https://jacky-2233.github.io/Jiuquan-HD/

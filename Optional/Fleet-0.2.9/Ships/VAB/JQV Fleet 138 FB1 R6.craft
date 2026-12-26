@@ -1,0 +1,442 @@
+ship = JQV Fleet 138 FB1 R6
+version = 1.12.5
+description = 风暴一号 · R6 独立尾裙 | Jiuquan 138 - Feng Bao 1 | 确认勤务塔已退开、138 固定塔平台已向外展开。确认让开后再分级。
+type = VAB
+size = 7.01,41.731,6.94
+steamPublishedFileId = 0
+persistentId = 3892607000
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Probe
+PART
+{
+    part = JQHDFB1Bus_3496029001
+    partName = Part
+    persistentId = 3496029101
+    pos = 0,31.45,0
+    attPos = 0,0,0
+    attPos0 = 0,31.45,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQHDFB1R6Mount2_3496029002
+    link = JQHDFB1Left_3496029006
+    link = JQHDFB1Right_3496029007
+    attN = bottom,JQHDFB1R6Mount2_3496029002_0|-0.37|0_0|-1|0_0|-0.37|0_0|-1|0
+    attN = shellLeft,JQHDFB1Left_3496029006_-1.3323636|0.37|0_0|1|0_-1.3323636|0.37|0_0|1|0
+    attN = shellRight,JQHDFB1Right_3496029007_1.3323636|0.37|0_0|1|0_1.3323636|0.37|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Mount2_3496029002
+    partName = Part
+    persistentId = 3496029102
+    pos = 0,25.93,0
+    attPos = 0,0,0
+    attPos0 = 0,-5.52,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 1
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQHDFB1R6Engine2_3496029201
+    link = JQHDFB1R6Ring_3496029003
+    link = JQHDUllageFB1_3496029711
+    attN = top,JQHDFB1Bus_3496029001_0|5.15|0_0|1|0_0|5.15|0_0|1|0
+    attN = bottom,JQHDFB1R6Ring_3496029003_0|-5.15|0_0|-1|0_0|-5.15|0_0|-1|0
+    attN = engine1,JQHDFB1R6Engine2_3496029201_0|-2.29|0_0|-1|0_0|-2.29|0_0|-1|0
+    attN = ullage,JQHDUllageFB1_3496029711_0|-4.45|0_0|-1|0_0|-4.45|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDUllageFB1_3496029711
+    partName = Part
+    persistentId = 3496029811
+    pos = 0,21.48,0
+    attPos = 0,0,0
+    attPos0 = 0,-4.45,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 2
+    resPri = 0
+    dstg = 2
+    sidx = 1
+    sqor = 2
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQHDFB1R6Mount2_3496029002_0|0|0_0|1|0_0|0|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Engine2_3496029201
+    partName = Part
+    persistentId = 3496029301
+    pos = 0,22.21,0
+    attPos = 0,0,0
+    attPos0 = 0,-3.72,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 1
+    resPri = 0
+    dstg = 1
+    sidx = 0
+    sqor = 1
+    sepI = -1
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQHDFB1R6Mount2_3496029002_0|1.43|0_0|1|0_0|1.43|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Ring_3496029003
+    partName = Part
+    persistentId = 3496029103
+    pos = 0,20.13,0
+    attPos = 0,0,0
+    attPos0 = 0,-5.8,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 2
+    resPri = 0
+    dstg = 2
+    sidx = 0
+    sqor = 2
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQHDFB1R6Tank_3496029004
+    attN = top,JQHDFB1R6Mount2_3496029002_0|0.65|0_0|1|0_0|0.65|0_0|1|0
+    attN = bottom,JQHDFB1R6Tank_3496029004_0|-0.65|0_0|-1|0_0|-0.65|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Tank_3496029004
+    partName = Part
+    persistentId = 3496029104
+    pos = 0,12.755,0
+    attPos = 0,0,0
+    attPos0 = 0,-7.375,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 2
+    resPri = 0
+    dstg = 3
+    sidx = -1
+    sqor = -1
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQHDFB1R6Skirt_3496029005
+    attN = top,JQHDFB1R6Ring_3496029003_0|6.725|0_0|1|0_0|6.725|0_0|1|0
+    attN = bottom,JQHDFB1R6Skirt_3496029005_0|-6.725|0_0|-1|0_0|-6.725|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Skirt_3496029005
+    partName = Part
+    persistentId = 3496029105
+    pos = 0,4.88,0
+    attPos = 0,0,0
+    attPos0 = 0,-7.875,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 2
+    resPri = 0
+    dstg = 3
+    sidx = -1
+    sqor = -1
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQHDFB1R6Quad_3496029202
+    attN = top,JQHDFB1R6Tank_3496029004_0|1.15|0_0|1|0_0|1.15|0_0|1|0
+    attN = bottom,JQHDFB1R6Quad_3496029202_0|-0.66|0_0|-1|0_0|-0.66|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1R6Quad_3496029202
+    partName = Part
+    persistentId = 3496030302
+    pos = 0,4.88,0
+    attPos = 0,0,0
+    attPos0 = 0,0,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 3
+    resPri = 0
+    dstg = 3
+    sidx = 0
+    sqor = 3
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = JQFHD138_3892607101
+    attN = bottom,JQFHD138_3892607101_0|-1.15|0_0|-1|0_0|-1.15|0_0|-1|0
+    attN = top,JQHDFB1R6Skirt_3496029005_0|-0.66|0_0|1|0_0|-0.66|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1Left_3496029006
+    partName = Part
+    persistentId = 3496029106
+    pos = 0,36.775,0
+    attPos = 0,0,0
+    attPos0 = 0,5.325,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = bottom,JQHDFB1Bus_3496029001_-1.3323636|-4.955|0_0|-1|0_-1.3323636|-4.955|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQHDFB1Right_3496029007
+    partName = Part
+    persistentId = 3496029107
+    pos = 0,36.775,0
+    attPos = 0,0,0
+    attPos0 = 0,5.325,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 1
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = bottom,JQHDFB1Bus_3496029001_1.3323636|-4.955|0_0|-1|0_1.3323636|-4.955|0_0|-1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+}
+PART
+{
+    part = JQFHD138_3892607101
+    partName = Part
+    persistentId = 3892607201
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-4.88,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 3
+    resPri = 0
+    dstg = 3
+    sidx = 1
+    sqor = 3
+    sepI = 2
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQHDFB1R6Quad_3496029202_0|3.73|0_0|1|0_0|3.73|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+}

@@ -1,6 +1,6 @@
 ship = JQV ZQ3 Zhuque-3
 version = 1.12.5
-description = 酒泉 ZQ3 | 朱雀三号 | 先右键塔架选择全部避让。预制动作可绑定动作组。开局默认避让。
+description = 酒泉 ZQ3 | 朱雀三号 | 在 KK 场景中点击塔架开关。确认避让后分级。
 type = VAB
 size = 51,105,39
 steamPublishedFileId = 0
@@ -12,7 +12,6 @@ OverrideDefault = False,False,False,False
 OverrideActionControl = 0,0,0,0
 OverrideAxisControl = 0,0,0,0
 OverrideGroupNames = ,,,
-_modVersions = Scale_Redist=3.3.2|ModuleManager=4.2.3|ClickThroughBlocker=2.1.10|0Harmony=2.2.1|HarmonyInstallChecker=2.2.1|Unity.Burst.Unsafe=1.0.0|Unity.Mathematics=1.0.0|Microsoft.Extensions.FileSystemGlobbing=6.0.21|System.IO.Compression=4.6.57|System.Runtime.CompilerServices.Unsafe=4.700.20|System.Runtime=4.0.0|Unity.Burst=1.7.4|System.IO.Compression.FileSystem=4.6.57|Unity.Collections=0.8.0|Unity.Jobs=0.2.9|KSPBurst=1.7.4|SerializationFix=1.0.1|BlendshapeModelLoader=1.6.4|TexturesUnlimited=1.6.4|ToolbarControl=0.1.9|Kopernicus.Parser=1.0.0|ModularFlightIntegrator=1.2.10|KSPTextureLoader.Burst=0.0.0|SharpDX=4.2.0|SharpDX.Direct3D11=4.2.0|SharpDX.DXGI=4.2.0|KSPTextureLoader=1.0.38|Kopernicus=1.12.251|BurstPQS=1.0.29|AdvancedPQSTools=1.6.1|SolverEngines=3.13.1|AJE=2.20.0|AtmosphereAutopilot.UI=1.0.0|AtmosphereAutopilot=1.6.1|B9PartSwitch=2.21.0|B9-PWings-Fork=0.46.1|BDAnimationModules=0.6.7|RNModules=1.2.1|BurstPQS.Kopernicus=1.0.29|ParallaxContinued=1.0.0|BurstPQS.ParallaxContinued=1.0.29|CCK=5.1.0|Shabby=0.4.2|ConformalDecals=0.4.2|Unity.TextMeshPro=2.1.6|ContractConfigurator=2.13.4|DepthMask=1.1.3|EditorExtensionsRedux=3.4.7|EngineGroupController=1.0.0|UnityGUIFramework=1.0.0|Atmosphere=3.1.1|CelestialShadows=3.1.1|CityLights=3.1.1|EVEManager=3.1.1|PartFX=3.1.1|PQSManager=3.1.1|ShaderLoader=3.1.1|Terrain=3.1.1|TextureConfig=3.1.1|Utils=3.1.1|_BuildManager=3.1.1|FerramAerospaceResearch.Base=0.16.1|FerramAerospaceResearch=0.16.1|ferramGraph=1.3.0|HangerExtenderExtended=3.6.1|KerbalChangelog=1.4.2|KerbalJointReinforcement=3.8.7|Renamer=1.7.0|KIU=1.0.0|Kopernicus.BurstPQS.KSCScatterMask=1.0.0|KSCSwitcher=2.2.0|0_MultipleModuleInPartAPI=1.0.0|KSPCommunityFixes=1.41.1|KSPWheel=0.0.0|LunarTransferPlanner=0.0.0|alglib=1.0.0|MechJeb2=2.15.3|MechJebLib=1.0.0|MechJebLibBindings=1.0.0|PatchManager=0.0.17|principia.ksp_plugin_adapter=2026.9.11|ROUtils=1.2.0|ProceduralFairings=6.8.0|ProceduralParts=2.8.0|RCSBuildAid=1.0.6|RealAntennas=2.12.0|RealChute=1.4.9059|RealFuels=15.16.1|RealHeat=5.1.0|RealismOverhaul=18.0.0|ROInstallChecker=1.1.0|Restock=1.0.0|ROLib=2.1.0|ROEngines=2.16.1|ROHeatshields=1.3.0|ROLoadingImages=1.0.0|RSSTimeFormatter=1.12.0|scatterer=0.903.0|SmokeScreen=2.8.14|KSPSteamCtrlr=0.0.1|StagedAnimation=1.0.0|StockAlarmClockDisabler=1.0.0|TestFlightAPI=2.2.0|TestFlight=2.2.0|TestFlightContracts=2.2.0|TestFlightCore=2.2.0|TextureReplacer=4.5.3|KerbalAlarmClock=3.14.2|TransferWindowPlanner=1.9.1|Waterfall=0.11.0
 PART
 {
 	part = KCLV.ZQ3.Adapter_4293785504
@@ -12019,12 +12018,5 @@ PART
         name = LaunchClamp
         isEnabled = True
         stagingEnabled = True
-    }
-    MODULE
-    {
-        name = JQPadController
-        isEnabled = True
-        targetMask = 3
-        separated = False
     }
 }

@@ -1,4 +1,4 @@
-Jiuquan HD 2.0.0 • Rights and attribution / 授权与署名
+Jiuquan HD 2.0.3 • Rights and attribution / 授权与署名
 
 All rights reserved for original contributions, except where otherwise noted.
 This release is provided for personal use in Kerbal Space Program. Third-party material remains subject to its original terms. The project's publication of the adapted tower does not grant permission to redistribute that work independently.
@@ -43,3 +43,18 @@ https://github.com/taniwha/io_object_mu
 CMSP was used for visual reference. CMSP tiles, reference photographs, game files, standalone KIU vehicles, Kerwis, OSSNTR, Tundra Space Center and Squad assets are not bundled. Optional scenery uses references to the player's own installation.
 Promotional images are Blender renders. No endorsement by the original authors or by any space agency is implied.
 
+
+• Additional credits for 2.0.3
+
+Jiuquan Night, including the lighting controller, its fixture layout and the two new light models, is part of Jiuquan HD. The player can edit the local settings. These terms apply to Jacky’s original work only. The permissions for each third-party work are preserved.
+
+The east and north transition maps in GameData/JiuquanCommercial/PluginData (JQR_East_Colour, JQR_East_Elevation, JQR_North_Colour and JQR_North_Elevation) combine local ground artwork with resampled colour and elevation data from Sol. Cropped, resized and blended by Jacky-2233 to meet the terrain around the scene. Credit to ballisticfox, the Sol project, RSS and their contributors. These adaptations are provided under CC BY-NC-SA 4.0. Original Sol tile packs are installed separately.
+商业区与老场边缘过渡图取自实尺 Sol 局部色图和高程，经过裁切、重采样和地表混合。适用 CC BY-NC-SA 4.0，感谢 Sol、RSS 与各位原作者。完整地表瓦片包另装。
+https://github.com/RSS-Reborn/Sol-Configs/blob/main/Sol-Configs/Credits-License.md
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The optional seven JQV Fleet craft are based on Jiuquan Fleet HD 0.2.9 examples by Jacky-2233. They include revised attachments, pad structures and release staging. Credit to the KIU and Kerwis teams for the vehicle assets referenced by these craft. The JQFHD138 support mesh includes geometry derived from the KCAP-based 5020 deck. These adapted craft and the JQFHD138 mesh are made available under CC BY-NC-SA 4.0. Vehicle parts for the optional craft come from the separate Fleet HD package.
+七份可选船档根据 Fleet HD 0.2.9 调整支座接口及分级。JQFHD138 底座包含改编自 KCAP 的台面。以上改编内容适用 CC BY-NC-SA 4.0。独立载具另装。
+https://github.com/Jacky-2233/Jiuquan-Fleet-HD/releases/tag/v0.2.9
+https://github.com/Jacky-2233/Jiuquan-Fleet-HD
+https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -1,3 +1,27 @@
+## Jiuquan HD 2.0.3 · 酒泉夜景与 Fleet 适配
+
+**KSP 1.12.5 · Real-scale Sol · Kerbal Konstructs**
+
+- 夜间照明随当地日落渐亮，覆盖道路、厂房、作业平台与塔顶。实时光源默认最多 24 盏，进入地图暂停，切回后恢复。蓝箭厂房的两个门板已与指示灯分开，夜间能看清门板接缝。
+- 场景分成南区、老场、商业区。603 沿用 9401 的菜单名，与 LC-120 一同放在 921 一侧。老场有两座固定塔，共用一座无物理碰撞的移动勤务塔。921 翻板先抬起 90°，外层再回转 180°。
+- 含 9 份基础船档与 7 份可选 Fleet 船档，适配风暴一号、天龙二号和力箭一号。三种底座随主包安装。力箭一号的连接点已按 0.2.9 的新尾裙调整。
+- 清理四个场景模型的无用材质引用，移除过时的重复勤务塔文件。保留地表色图和高程过渡。
+
+**Upgrade** — Back up saves, custom KK edits and matching craft. Move previous Jiuquan HD folders outside KSP before installing. Merge the two top-level folders GameData and Ships into the game root. Keep Sol-Textures in place. Version 2.0.3 has a different archive layout from the 2.0.1 SpaceDock upload.
+
+- Daylight fades the lights automatically. Real-time lights follow the camera and active vessel with a default limit of 24. Map view suspends them. LandSpace door leaves and indicators now use separate meshes.
+- Three districts and nine launch sites with KIU. The southern site includes 921, 603 (9401) and LC-120. The two heritage pads share one rail tower. The 921 service decks fold up before the outer panels swing through 180°.
+- Seven optional [Jiuquan Fleet HD 0.2.9](https://github.com/Jacky-2233/Jiuquan-Fleet-HD/releases/tag/v0.2.9) craft add pad supports for Feng Bao 1, Tianlong 2 and Lijian 1. Updated Lijian 1 skirt clearance. Four models have unused material references removed.
+- For lighting, adjust maxLights in GameData/JiuquanNight/Settings.cfg and restart. Use 8 for a lighter budget or 0 for emissive lenses only.
+
+**安装提醒**　先备份并移出旧版酒泉目录，再把 GameData 和 Ships 合入游戏根目录。保留 Sol-Textures。完整九工位需要 KIU。可选船档需要另装 Fleet HD 0.2.9，再合并 Optional/Fleet-0.2.9/Ships。详见 INSTALL.txt。
+
+[宣传页与短片 · Gallery and film](https://jacky-2233.github.io/Jiuquan-HD/#motion) · [安装说明 · Installation](https://github.com/Jacky-2233/Jiuquan-HD/blob/v2.0.3/INSTALL.txt)
+
+验证范围涵盖发布资产、Blender 动画和独立 KSP 灯光测试。未在完整 Sol 环境逐个飞行验证九个工位。Asset checks, Blender animation checks and an isolated KSP lighting test were completed. Full Sol flights at all nine sites remain unverified.
+
+---
+
 ## Jiuquan HD 2.0.0 · 九个工位与可动塔架
 
 **KSP 1.12.5 · Real-scale Sol · Kerbal Konstructs**

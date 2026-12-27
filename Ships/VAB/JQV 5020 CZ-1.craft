@@ -1,6 +1,6 @@
 ship = JQV 5020 CZ-1
 version = 1.12.5
-description = 酒泉 5020 | 长征一号 | 在 KK 场景中点击塔架开关。确认避让后分级。
+description = 酒泉 5020 | 长征一号 | 在 KK 场景中点击塔架开关。确认避让后分级。 | 先全油门点火，待推力稳定后再分级解锁。Full throttle, stage to ignite, then stage again at full thrust.
 type = VAB
 size = 91,57,33
 steamPublishedFileId = 0
@@ -2947,11 +2947,11 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 4
+	istg = 5
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 4
+	sqor = 5
 	sepI = 3
 	attm = 0
 	sameVesselCollision = False

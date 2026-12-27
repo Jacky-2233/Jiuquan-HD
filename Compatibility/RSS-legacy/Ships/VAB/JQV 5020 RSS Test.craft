@@ -1,0 +1,113 @@
+ship = JQV 5020 RSS Test
+version = 1.12.5
+description = 5020 | 长征一号 Lite 单件试射箭。先移开共用勤务塔并打开固定塔工作平台。CZ-1 Lite demo. Park the shared tower and open the galleries before staging.
+type = VAB
+size = 13,43,13
+steamPublishedFileId = 0
+persistentId = 3020400120
+rot = 0,0,0,0
+missionFlag = Squad/Flags/rings
+vesselType = Probe
+PART
+{
+ part = JQFCZ1Lite_3020400121
+ partName = Part
+ persistentId = 3020400121
+ pos = 0,22.136,0
+ attPos = 0,0,0
+ attPos0 = 0,22.136,0
+ rot = 0,0,0,1
+ attRot = 0,0,0,1
+ attRot0 = 0,0,0,1
+ mir = 1,1,1
+ symMethod = Radial
+ autostrutMode = Off
+ rigidAttachment = False
+ istg = 0
+ resPri = 0
+ dstg = 0
+ sidx = 0
+ sqor = 0
+ sepI = 0
+ attm = 0
+ sameVesselCollision = False
+ modCost = 0
+ modMass = 0
+ modSize = 0,0,0
+    link = JQVAB5020_3020400122
+    attN = bottom,JQVAB5020_3020400122_0|-17.73|0_0|-1|0_0|-17.73|0_0|-1|0
+ EVENTS
+ {
+ }
+ ACTIONS
+ {
+ }
+ PARTDATA
+ {
+ }
+ RESOURCE
+ {
+  name = ElectricCharge
+  amount = 600
+  maxAmount = 600
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+ RESOURCE
+ {
+  name = SolidFuel
+  amount = 850
+  maxAmount = 850
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+}
+PART
+{
+    part = JQVAB5020_3020400122
+    partName = Part
+    persistentId = 3020400122
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-22.136,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQFCZ1Lite_3020400121_0|4.406|0_0|1|0_0|4.406|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+}

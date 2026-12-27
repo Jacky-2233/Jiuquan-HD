@@ -1,3 +1,15 @@
+## 2.0.4 · LC-43 与旧版 RSS / LC-43 and legacy RSS
+
+- 提供独立的 2.0.4-SOL、2.0.4-RSS-legacy 完整包和一份从干净的 2.0.3 升级到旧 RSS 的增量补丁。使用 KSP 1.12.5。两个完整包任选一个。
+- 根据航拍参考修改 LC-43。921、603 和 LC-120 留在同一场区。补齐两处回车道、支路、18 栋配套建筑、草地与防护林，调整 603 塔楼的蓝白立面与吊臂朝向。
+- KK 的 921 菜单名更新为 Jiuquan 921 - SLS-1。九个工位各有独立图片和配套船档提示。原有组名、实例标识、塔架动作和夜灯保留。
+- 三个场区周围增加 6144 × 4992 的卫星色图，保留近场地表与原有星球瓦片。宣传页支持缩放、拖动、建筑近景和独立的在线卫星图层。
+- 旧 RSS 使用独立地形适配、921 底座和朱雀三号场坪。未装 KIU 和 Kerwis 的游戏也有九份试射船档。5020 使用专用的长征一号 Lite，另四份 RSS Test 使用天龙二号 Lite。
+- 修正 603 底座接地。长一、长二丁及朱雀二号、三号的实尺船档采用与长二 F 相同的两次分级操作。先点火，待推力建立后再解锁。5020 和 138 的活动平台只播放动画，保留固定支撑及可点击开关，防止合拢时挤开火箭。
+- 两个版本已在独立 KSP 环境内检查选场。旧 RSS 九个工位均用随包沙盒船档验证了底座连接、塔架避让和分级离架，并检查了切换酒泉航天中心后的地形。宣传页提供 18 张 KSP 游戏原图。测试不含完整入轨。
+
+Separate SOL and RSS-legacy builds, a revised LC-43 with new access roads, support buildings and shelterbelts, individual KK site photos, a new regional colour layer and a zoomable atlas. Reselect Jiuquan 921 - SLS-1 after upgrading. Legacy RSS includes nine sandbox craft and supports installations without KIU. Pad 5020 gets a narrower CZ-1 Lite. The five full-scale craft now separate ignition and clamp release. Corrected pad 603 ground contact and removed collision from the moving decks at 5020 and 138. Use one full build or the legacy upgrade for a clean 2.0.3 installation.
+
 ## Jiuquan HD 2.0.3 · 酒泉夜景与 Fleet 适配
 
 **KSP 1.12.5 · Real-scale Sol · Kerbal Konstructs**

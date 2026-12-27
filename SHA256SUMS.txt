@@ -1,1 +1,3 @@
-903961619229faa8cde55ab0b6d2f9c1d75eb450821cc193fa86b95788a7366a  JiuquanHD-2.0.3.zip
+297c751223cb1a85ec2a5012a52c2831b7eac9b2b761644f034acb7c6a2e5236  JiuquanHD-2.0.4-RSS-legacy-patch.zip
+b9744cb04b157230baa6fc924ca9a599027fe74a0ade53affd22af5f51d65fdd  JiuquanHD-2.0.4-RSS-legacy.zip
+7493584be135064061e9fefc23d46f11366e0fea7dd4eb3b7e46f07143fa3829  JiuquanHD-2.0.4-SOL.zip

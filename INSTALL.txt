@@ -1,27 +1,39 @@
-酒泉 HD 2.0.3   /   Jiuquan HD 2.0.3
-KSP 1.12.5   ·   实尺 Sol   ·   Kerbal Konstructs
+酒泉 HD 2.0.4   /   Jiuquan HD 2.0.4
+KSP 1.12.5   ·   Kerbal Konstructs   ·   SOL 或 RSS-legacy，二选一 / Install one edition
 
-一   安装
+一   先确认你的地球模组
 
-1. 在独立 KSP 环境安装 ModuleManager、实尺 Sol、对应的 Sol-Textures、Kerbal Konstructs 与各自前置。请勿与 RealSolarSystem 叠装。没有 KIU 时保留 921 基础场景。
-2. 要启用全部九个工位，安装 KIU 的 KCLV 及酒泉发射台资源。神舟飞船另需 KCHS。长一和长二丁需要 Kerwis Chinese Aerospace Pack 1.1.3 及其 RO 配置。多部件示例按实尺 RO 环境制作。可选 Textures Unlimited、OSSNTR 和 Tundra Space Center。
-3. 退出 KSP，备份存档、手动调整的 KK 场景和所有同名船档。把以下旧版酒泉目录移出 GameData。备份放在 KSP 目录外，避免被游戏重复读取。
+• JiuquanHD-2.0.4-SOL.zip
+  实尺 Sol、匹配的 Sol-Textures、Advanced PQS Tools 和相应前置。完整九工位需要 KIU 的 KCLV 及酒泉发射台资源。无 KIU 时只有 921 基础场景。
+• JiuquanHD-2.0.4-RSS-legacy.zip
+  旧版 RealSolarSystem、RSS-Textures、Kopernicus 和相应前置。无需 Sol。适配测试使用 RSS 20.1.3、Kopernicus 246、KK 1.12.2.0、KSC Switcher 2.2.0。保留原有 KSC 选择。九个工位都有不依赖外部载具的沙盒船档。
+• 两个完整包都需要 ModuleManager、Kerbal Konstructs 及其前置。请勿在同一 GameData 中同时安装两套地球系统或两个版本的酒泉 HD。切换版本时，按下方完整安装步骤换掉七个旧目录。
+
+二   安装完整包
+
+1. 退出 KSP，备份存档、自定义 KK 配置及同名船档。将下列旧版目录移到游戏外。使用增量补丁时请跳过本节，见 PATCH-RSS.txt。
 
    JSLC921   JiuquanHD   JiuquanCommercial   JiuquanVAB
    JiuquanFleet   JiuquanFleetPads   JiuquanNight
 
-   JiuquanFleet 是主包演示载具。JiuquanFleetHD 是独立模组。如果从 SpaceDock 2.0.1 升级，请单独管理旧版 Fleet HD。请勿删除 JSI、JiuquanDev、KIU、Kerwis 或 Sol-Textures。当前包不附带这些目录。
+   JiuquanFleet 随主包提供，JiuquanFleetHD 是独立模组。保留独立安装的模组及原有星球贴图。升级自 2.0.1 时也请保留自行管理的 JSI 和 JiuquanDev。
 
-4. 把压缩包顶层 GameData 和 Ships 合入 KSP_x64.exe 所在目录。检查 GameData/JiuquanNight/Plugins/JiuquanNight.dll 和 Ships/VAB/JQV 921 CZ-2F.craft 是否在位。出现 GameData/GameData 时请检查解压层级。Source、Optional、文档都不用放进 GameData。
-5. 可选多部件火箭请另装 Jiuquan Fleet HD 0.2.9，再将 Optional/Fleet-0.2.9/Ships 合入游戏根目录。请同时更新力箭一号底座与船档。已有的旧船请重新挂接支座，或加载随附的新船。未安装 Fleet HD 时请跳过该目录。
+2. 将压缩包顶层 GameData 和 Ships 合入 KSP_x64.exe 所在目录。检查 GameData/JiuquanNight/Plugins/JiuquanNight.dll。旧 RSS 还要有 GameData/JiuquanHD/Plugins/JiuquanLegacySurface.dll。避免出现 GameData/GameData。Source、Optional 和文档无需放入 GameData。
+3. 进入沙盒 VAB，开启库存飞船，搜索 JQV。曾保存旧工位名 Jiuquan HD 的玩家，请在 KK 中重选 Jiuquan 921 - SLS-1。603 沿用 9401 的菜单名。用下表配对发射场和船档，示例已带支撑件。先确认夜间灯光与动画正常，再转入旧存档。
 
-二   选场与动作
+三   选场与可选载具
 
-开启库存飞船显示，在沙盒模式的 VAB 搜索 JQV。按下表配对 KK 场区。示例船档已带支撑件，无需重复安装。603 在菜单中继续使用 9401 名称以兼容旧存档。
+旧 RSS 默认船档
+921 / 9401 / 5020 / ZQ2 / ZQ3 对应 JQV 921 RSS Test、JQV 9401 RSS Test、JQV 5020 RSS Test、JQV ZQ2 RSS Test、JQV ZQ3 RSS Test。
+5020 使用专门适配塔架的长征一号 Lite。另四份 RSS Test 使用天龙二号 Lite 检查底座。其余四个工位使用下表列出的简化船档。Lite 为单件沙盒示例，性能和级数按游戏演示设计。没有 KIU 时使用自带的 921 底座和朱雀三号场坪。
+
+可选实箭
+KIU KCLV 提供长二 F、朱雀二号和朱雀三号，神舟另需 KCHS。长一和长二丁需 Kerwis KCAP 1.1.3 及其 RO 配置。多部件示例面向实尺 RO。旧 RSS 完整包将这五份船档单列在 Optional/Vehicles/Ships，装好对应前置后再选用。Sol 包将它们放在顶层 Ships。
+七份可选 Fleet 船档需要另装 Jiuquan Fleet HD 0.2.9 及其前置。将 Optional/Fleet-0.2.9/Ships 合入 KSP 根目录。旧船请重新挂接力箭底座。Textures Unlimited、OSSNTR 与 Tundra Space Center 都是可选项。
 
 | 工位 · Pad | KK 发射场 · Site | VAB 船档 · Craft | 载具 · Vehicle | 控制 · Controls |
 |---|---|---|---|---|
-| 921 | Jiuquan HD | JQV 921 CZ-2F | KIU · KCLV + KCHS | KK |
+| 921 | Jiuquan 921 - SLS-1 | JQV 921 CZ-2F | KIU · KCLV + KCHS | KK |
 | 603 / 9401 | Jiuquan 9401 - SLS-2 | JQV 9401 CZ-2D | Kerwis KCAP · RO | VAB |
 | LC-120 | Jiuquan LC-120 - TL-2 | JQV 120 Tianlong 2 Lite | Lite / Fleet | VAB |
 | 5020 | Jiuquan 5020 - Dong Fang Hong 1 | JQV 5020 CZ-1 | Kerwis KCAP · RO | KK |
@@ -32,13 +44,14 @@ KSP 1.12.5   ·   实尺 Sol   ·   Kerbal Konstructs
 | CZ-12A | Jiuquan Commercial - CZ-12A | JQV 12A CZ-12A | Demo | VAB |
 
 退出 KK 编辑模式后再操作场景开关。分级前先把火箭周围的机构完全移开。
+长一、长二丁、长二 F、朱雀二号和三号使用两次分级。塔架避让后，先将油门推满并分级点火。确认发动机正常、推力足够，再分级解锁底座。旧 RSS 随包沙盒示例仍为一次分级。
 
 • 921　发光入口控制翻板和外层。打开时翻板先收起，外层随后打开。琥珀色双箭头单独控制内臂。厂房中央入口同时控制两跨门。
 • 5020、138　固定塔黄铜箭头操纵工作平台。共用勤务塔前轮架的双箭头播放 18 秒轨道动画，停稳后可反向播放。一次只使用一个老场工位。移动件不参与物理碰撞，开关仍接收点击。
 • 朱雀二号　点击塔旁发光开关。朱雀三号用琥珀色 OUT 和青色 IN 分控外层与内臂。蓝箭厂房两扇门的开关各在门框右侧。
 • 603、LC-120、力箭一号、长征十二号甲　右键底座或使用动作组。选择「全部避让」后等待动画完成。其他工位的 KK 开关需要单独操作。活动构件没有完整的步行碰撞面。
 
-三   灯光
+四   灯光
 
 默认随场区当地日照渐变，地图视图暂停实时灯。编辑 GameData/JiuquanNight/Settings.cfg 后重启 KSP。
 maxLights 默认为 24，可设 0 到 48。建议低配置先试 8。0 仅保留发光灯罩。
@@ -47,13 +60,20 @@ intensity 默认为 1.0，可设 0 到 2。diagnostics 默认关闭，排查问�
 
 English installation
 
-1. Install KSP 1.12.5, ModuleManager, real-scale Sol, matching Sol-Textures, Kerbal Konstructs and their dependencies. Keep this installation separate from RealSolarSystem. Without KIU the base 921 scenery is available.
-2. Install KIU KCLV including its Jiuquan launch pad assets for all nine launch sites. Add KCHS for Shenzhou and Kerwis KCAP 1.1.3 with its RO configuration for CZ-1 and CZ-2D. The multipart examples target a real-scale RO setup. Textures Unlimited, OSSNTR and Tundra Space Center are optional.
-3. Quit KSP. Back up saves, custom KK edits and matching craft. Move the seven Jiuquan HD folders listed above out of the game before upgrading. Keep Sol-Textures and independently installed mods. The SpaceDock 2.0.1 archive also contained JSI, JiuquanDev and a separate JiuquanFleetHD folder. Manage these separately.
-4. Merge the included GameData and Ships into the folder containing KSP_x64.exe. Keep Source and Optional outside GameData. Enable stock vessels in Sandbox and search for JQV in the VAB. Match the vessel to the exact KK name listed above.
-5. For the seven optional craft, install Jiuquan Fleet HD 0.2.9 separately and merge Optional/Fleet-0.2.9/Ships into the KSP root. Update both the Lijian 1 craft and its support. Reattach the support on older custom builds. Lite craft remain available without Fleet HD.
+Install one edition with KSP 1.12.5, ModuleManager, Kerbal Konstructs and their dependencies.
+
+• 2.0.4-SOL requires real-scale Sol, matching Sol-Textures and Advanced PQS Tools for the new colour layer. Install KIU KCLV with its Jiuquan launchpad assets for all nine sites. Only basic 921 scenery is available without KIU.
+• 2.0.4-RSS-legacy requires RealSolarSystem, RSS-Textures and Kopernicus. The test install used RSS 20.1.3, Kopernicus 246, KK 1.12.2.0 and KSC Switcher 2.2.0. This edition does not require Sol or KIU. It leaves your KSC selection unchanged.
+• Never mix Earth systems or install both editions in one GameData.
+
+1. Exit KSP. Back up saves, custom scenery and matching craft. For a full install remove the seven old Jiuquan folders listed above from the game first. Keep your planetary textures and separately installed mods. For the incremental RSS patch instead follow PATCH-RSS.txt.
+2. Merge only the top-level GameData and Ships into the KSP root. Enable stock vessels in Sandbox. Search JQV and select the matching KK site. Reselect Jiuquan 921 - SLS-1 if the old name was saved.
+3. RSS ships with all nine sandbox examples. At 921, 9401, 5020, ZQ2 and ZQ3 select JQV followed by the pad code and RSS Test. 5020 uses the narrower CZ-1 Lite. The other four RSS Test craft use TL-2 Lite. These single-piece sandbox examples have simplified performance and staging. At the other four sites use the table above.
+4. For the matching vehicles install KIU KCLV for the Long March 2F and Zhuque examples, KCHS for Shenzhou, and Kerwis KCAP 1.1.3 with RO for the Long March 1 and 2D. These five craft are in Optional/Vehicles/Ships on RSS and Ships on Sol. The seven additional Fleet craft in Optional/Fleet-0.2.9/Ships require the separate Jiuquan Fleet HD 0.2.9 and its dependencies. Reattach the support on older Lijian 1 builds.
 
 Controls
+
+For CZ-1, CZ-2D, CZ-2F, ZQ-2 and ZQ-3, clear the tower, set full throttle, then stage to ignite. Check the engines and thrust before staging again to release the clamp. The nine default RSS sandbox craft use one stage for liftoff.
 
 Exit KK edit mode. At 921 the lit entrance controls the hinged decks and enclosure. Use the double chevron for the inner arms. The centre entrance opens both assembly bays. At 5020 and 138 use the brass arrows on each fixed tower, then the front wheel carriage on the shared rail tower. Allow 18 seconds per rail move. Use one heritage pad at a time. The moving rail tower is visual only except for its switch.
 Use the lit switch at ZQ-2 and the OUT and IN switches at ZQ-3. Each LandSpace hall door has its own switch to the right of the opening. For the other four pads use the base part menu or action groups. Select 全部避让 and wait for the animation before staging. Operate KK controls separately. Some animated structures lack walkable collision surfaces.
@@ -65,6 +85,7 @@ Optional craft by pad
 LC-120    JQV Fleet 120 TL2 R5   /   TL2C R5   /   TL2X R6
 LJ-1      JQV Fleet LJ1 R6
 
+RSS   https://github.com/KSP-RO/RealSolarSystem/releases
 Sol   https://github.com/RSS-Reborn/Sol-Configs/wiki
 KK    https://github.com/KSP-RO/Kerbal-Konstructs/releases
 KIU   https://github.com/Armo00/KIU-Pack

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jiuquan HD · World Imagery</title>
+<style>
+html,body{margin:0;overflow:hidden;background:#0c1723;color:#fff}
+arcgis-embedded-map{height:100dvh;width:100%;display:block}
+</style>
+</head>
+<body>
+<script type="module">
+const send = type => window.parent.postMessage('earth-'+type,location.origin)
+const params=new URLSearchParams(location.search)
+document.documentElement.lang=params.get('lang')==='en'?'en':'zh-CN'
+const [x,y]=(params.get('center')||'').split(',').map(Number)
+const point=x>100&&x<101&&y>40.9&&y<41.4?[x,y]:[100.29141,40.95788]
+const el=document.createElement('arcgis-embedded-map')
+el.setAttribute('item-id','52bdc7ab7fb044d98add148764eaa30a')
+el.setAttribute('theme','dark')
+el.setAttribute('center',point.join(','))
+el.setAttribute('scale',innerWidth<490?'9200':'6400')
+el.setAttribute('scroll-enabled','')
+document.body.append(el)
+addEventListener('keydown',ev=>{if(ev.key==='Escape')window.parent.postMessage('exit-map',location.origin)})
+let finished=false
+function notify(state){
+ if(!finished){finished=true;send(state)}
+}
+try{
+ await import('https://js.arcgis.com/5.2/embeddable-components/')
+ await customElements.whenDefined('arcgis-embedded-map')
+ await el.componentOnReady()
+ // A ready component may still be waiting for its web map and tiles.
+ const probe=()=>{
+  if(finished)return
+  const loaded=performance.getEntriesByType('resource').some(r=>r.name.includes('/tile/')&&r.duration>0&&(!r.responseStatus||r.responseStatus<400))
+  if(loaded)notify('ready')
+  else setTimeout(probe,250)
+ }
+ probe()
+}catch{notify('error')}
+</script>
+</body></html>

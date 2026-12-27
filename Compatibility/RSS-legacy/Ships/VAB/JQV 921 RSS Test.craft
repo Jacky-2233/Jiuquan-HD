@@ -1,0 +1,113 @@
+ship = JQV 921 RSS Test
+version = 1.12.5
+description = 921 | RSS 试射用天龙二号 Lite，非该工位历史配箭。起飞前请分别打开外层与内臂，等待两者完全避让。 TL-2 Lite test vehicle. Clear all arms before staging.
+type = VAB
+size = 13,43,13
+steamPublishedFileId = 0
+persistentId = 3020400100
+rot = 0,0,0,0
+missionFlag = Squad/Flags/rings
+vesselType = Probe
+PART
+{
+ part = JQFTL2_3020400101
+ partName = Part
+ persistentId = 3020400101
+ pos = 0,24.88742,0
+ attPos = 0,0,0
+ attPos0 = 0,24.88742,0
+ rot = 0,0,0,1
+ attRot = 0,0,0,1
+ attRot0 = 0,0,0,1
+ mir = 1,1,1
+ symMethod = Radial
+ autostrutMode = Off
+ rigidAttachment = False
+ istg = 0
+ resPri = 0
+ dstg = 0
+ sidx = 0
+ sqor = 0
+ sepI = 0
+ attm = 0
+ sameVesselCollision = False
+ modCost = 0
+ modMass = 0
+ modSize = 0,0,0
+    link = JQVAB921_3020400102
+    attN = bottom,JQVAB921_3020400102_0|-16.4|0_0|-1|0_0|-16.4|0_0|-1|0
+ EVENTS
+ {
+ }
+ ACTIONS
+ {
+ }
+ PARTDATA
+ {
+ }
+ RESOURCE
+ {
+  name = ElectricCharge
+  amount = 600
+  maxAmount = 600
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+ RESOURCE
+ {
+  name = SolidFuel
+  amount = 850
+  maxAmount = 850
+  flowState = True
+  isTweakable = True
+  hideFlow = False
+  isVisible = True
+  flowMode = Both
+ }
+}
+PART
+{
+    part = JQVAB921_3020400102
+    partName = Part
+    persistentId = 3020400102
+    pos = 0,0,0
+    attPos = 0,0,0
+    attPos0 = 0,-24.88742,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = True
+    istg = 0
+    resPri = 0
+    dstg = 0
+    sidx = 0
+    sqor = 0
+    sepI = 0
+    attm = 0
+    sameVesselCollision = False
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,JQFTL2_3020400101_0|8.48742|0_0|1|0_0|8.48742|0_0|1|0
+    EVENTS
+    {
+    }
+    ACTIONS
+    {
+    }
+    PARTDATA
+    {
+    }
+    MODULE
+    {
+        name = LaunchClamp
+        isEnabled = True
+        stagingEnabled = True
+    }
+}

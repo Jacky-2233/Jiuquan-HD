@@ -1,4 +1,4 @@
-Jiuquan HD 2.0.3 • Rights and attribution / 授权与署名
+Jiuquan HD 2.0.4 • Rights and attribution / 授权与署名
 
 All rights reserved for original contributions, except where otherwise noted.
 This release is provided for personal use in Kerbal Space Program. Third-party material remains subject to its original terms. The project's publication of the adapted tower does not grant permission to redistribute that work independently.
@@ -26,7 +26,7 @@ https://polyhaven.com/a/aerial_rocks_02
 Jiuquan HD scenery and original art by Jacky / Jacky-2233. JQPadController.cs is provided with the compiled JiuquanVAB.dll for inspection. The original project terms do not override the third-party terms below.
 
 • Adaptations and dependencies
-The KIU team and Armo00 created the Zhuque-3 launch tower. GameData/JiuquanVAB/ZQ3 (including its textures), the integration configuration JQVABZQ3.cfg, and KIU-based example craft (921, ZQ2, ZQ3) are distributed under CC BY-NC-SA 4.0. The tower has been split into independent playback channels with revised mounts, lighting and collision geometry. Original materials were retained. The 921 mobile base is referenced from the user's installed KIU.
+The KIU team and Armo00 created the Zhuque-3 launch tower. GameData/JiuquanVAB/ZQ3 (including its textures), the integration configuration JQVABZQ3.cfg, and KIU-based example craft (921, ZQ2, ZQ3) are distributed under CC BY-NC-SA 4.0. The tower has been split into independent playback channels with revised mounts, lighting and collision geometry. Original materials were retained. The 921 mobile base is referenced from the user's installed KIU when available. The legacy edition supplies an original alternate base and service yard for use without KIU.
 KIU 团队与 Armo00 制作的原始朱雀三号塔架按 CC BY-NC-SA 4.0 改编，拆分动画并调整支座、灯光与碰撞。原始 KIU 载具模组另装。上游鸣谢包括 Velctor、Bingo、Akino、AtomicTech、Adiri、IcecoveryStudio 和 Armor。
 https://github.com/Armo00/KIU-Pack
 https://github.com/Armo00/KIU-Pack/blob/master/Readme.txt
@@ -58,3 +58,25 @@ The optional seven JQV Fleet craft are based on Jiuquan Fleet HD 0.2.9 examples 
 https://github.com/Jacky-2233/Jiuquan-Fleet-HD/releases/tag/v0.2.9
 https://github.com/Jacky-2233/Jiuquan-Fleet-HD
 https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+• Satellite imagery and terrain / 卫星影像与地形
+
+Contains modified Copernicus Sentinel data 2026.
+Sentinel-2 L2A, 2026-09-28, 47TNF and 47TPF, accessed through the Earth Search Sentinel-2 cloud-optimized archive. Reprojected, mosaicked, colour adjusted and compressed for the overview, web tiles and local JQ204_Surround colour map. The source is independent of this project. No endorsement is implied.
+https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-2
+https://ewds.climate.copernicus.eu/licences/ec-sentinel
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+
+The Sol edition blends the outer margin of JQ204_Surround.dds with resampled Sol colour tiles. The adapted map is provided under CC BY-NC-SA 4.0, with credit to ballisticfox and the Sol and RSS contributors. The RSS-legacy map uses the Sentinel mosaic and blends into the existing RSS colour in game. Original planet packs are not included.
+https://github.com/RSS-Reborn/Sol-Configs/blob/main/Sol-Configs/Credits-License.md
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+网页实景按钮按需载入 Esri World Imagery，提供方与署名随地图显示。游戏和下载包均不包含 Esri 瓦片。网页近景是 Blender 模型的正射渲染。工位标记用于游戏导航。
+The website's optional imagery mode loads Esri World Imagery on demand with provider attribution in the map. No Esri imagery is included in either download. The district and pad detail layers are orthographic Blender renders of the game models.
+
+• Legacy integration
+
+JiuquanLegacySurface.cs accompanies JiuquanLegacySurface.dll. KSP, Kopernicus, Real Solar System, Kerbal Konstructs, KSC Switcher and ModuleManager are separate dependencies or optional integrations. Their binaries are not redistributed here.
+https://github.com/Kopernicus/Kopernicus
+https://github.com/KSP-RO/RealSolarSystem
+https://github.com/KSP-RO/KSCSwitcher

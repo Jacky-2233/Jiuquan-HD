@@ -1,0 +1,37 @@
+酒泉 HD 2.0.4-RSS-legacy 增量补丁
+Jiuquan HD 2.0.4-RSS-legacy incremental upgrade
+
+仅供已安装未改动的 Jiuquan HD 2.0.3 七个 GameData 目录，且行星系统为旧版 RealSolarSystem 的 KSP 1.12.5 使用。补丁不含所有贴图和模型。首次安装、使用其他版本、改动过场区或无法确认版本时请改用完整包 JiuquanHD-2.0.4-RSS-legacy.zip。
+不要给使用 Sol 的游戏打此补丁。不要把 Sol、Sol-Textures 或开发版 GameData 复制到旧 RSS 游戏。不会改动 RSS 自带星球贴图、KSC Switcher 站点和存档。
+
+1. 退出 KSP。把以下七个旧目录及同名船档备份到游戏外。保留原目录，补丁需要用到其中未变化的文件。
+   GameData/JSLC921
+   GameData/JiuquanHD
+   GameData/JiuquanCommercial
+   GameData/JiuquanVAB
+   GameData/JiuquanFleet
+   GameData/JiuquanFleetPads
+   GameData/JiuquanNight
+
+2. 可选校验。在游戏根目录解压本包中的 Verify-RSS.ps1、Base-SHA256.txt 和 RSS-SHA256.txt，先运行 .\Verify-RSS.ps1 -Stage Before 检查。也可以用其他 SHA-256 工具核对 Base-SHA256.txt。若缺失文件或内容有改动，请用完整包安装。校验只读取文件。
+
+3. 将补丁顶层 GameData 和 Ships 合并到 KSP_x64.exe 所在目录，允许覆盖同名文件。无需把 Source 和文档放进 GameData。没有 KIU 或 Kerwis 时，若旧版 Ships/VAB 存在不适用的五份旧船档，请将它们移至游戏外的备份中，保留原来的自制船档。五份船档可从 Optional/Vehicles/Ships/VAB 选装。
+
+   JQV 921 CZ-2F.craft
+   JQV 9401 CZ-2D.craft
+   JQV 5020 CZ-1.craft
+   JQV ZQ2 Zhuque-2.craft
+   JQV ZQ3 Zhuque-3.craft
+
+4. 可用 .\Verify-RSS.ps1 -Stage After 验证游戏文件和九份沙盒船档。启动游戏后在沙盒 VAB 选择 JQV 921 RSS Test，在 KK 选择 Jiuquan 921 - SLS-1。请按 INSTALL.txt 操作塔架。回退时将七个已更新的目录移出游戏，再恢复完整备份。
+
+Only for the seven original Jiuquan HD 2.0.3 GameData folders on legacy RealSolarSystem. For new or modified installations use the complete RSS-legacy archive. This patch is not a planet pack. Do not install it on Sol.
+
+Exit KSP and back up the seven folders above, saves and matching craft outside the game. Leave the original folders in place. Merge GameData and Ships from this patch into the KSP root, replacing matching files. Keep existing planet packs and KSC Switcher sites. If the vehicle mods are absent, move any old copies of the five optional craft listed above outside the game. See INSTALL.txt for controls.
+
+Optional integrity check in PowerShell from the KSP root with the script and both checksum lists next to KSP_x64.exe
+
+.\Verify-RSS.ps1 -Stage Before
+.\Verify-RSS.ps1 -Stage After
+
+The first command checks the previous GameData. The second checks the updated GameData and nine sandbox craft. Both are read-only. Remove the seven updated folders before restoring a backup.

@@ -1,6 +1,6 @@
 ship = JQV 921 CZ-2F
 version = 1.12.5
-description = 酒泉 921 | 长征二号 F | 在 KK 场景中点击塔架开关。确认避让后分级。
+description = 酒泉 921 | 长征二号 F | 在 KK 场景中点击塔架开关。确认避让后分级。 | 先全油门点火，待推力稳定后再分级解锁。Full throttle, stage to ignite, then stage again at full thrust.
 type = VAB
 size = 60,94,64
 steamPublishedFileId = 0

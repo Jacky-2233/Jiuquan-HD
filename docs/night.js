@@ -25,7 +25,7 @@ language.onclick=()=>{en=!en;translate()}
 addEventListener('hashchange',()=>{if(['#en','#zh'].includes(location.hash)){en=location.hash==='#en';translate()}})
 // Read the same KK names, craft and daylight variants as the gallery.
 const siteCards = $$('#sites .card')
-const zones = $$('.district')
+let atlas = null
 const viewButtons = $$('[data-group]')
 const zoomMap = $('#map-zoom')
 let selectedSite = siteCards[0]
@@ -40,20 +40,10 @@ function updateLocator() {
  const data = selectedSite.querySelectorAll('figcaption p')
  $('#map-kk').textContent = data[0].lastChild.textContent
  $('#map-vab').textContent = data[1].lastChild.textContent
- for (const zone of zones) {
-   const on = zone.dataset.area === selectedSite.dataset.zone
-   zone.classList.toggle('picked',on)
-   const area = zone.querySelector('.area')
-   const pin = zone.querySelector('.pin')
-   pin.setAttribute('aria-label',area.textContent)
-   for (const b of [area,pin]) b.setAttribute('aria-pressed',String(on))
- }
- for (const btn of $$('.codes button')) {
-   const card = document.getElementById(btn.dataset.site)
-   btn.setAttribute('aria-pressed',String(card===selectedSite))
-   btn.setAttribute('aria-label',card.querySelector('img').alt)
-   btn.title=btn.getAttribute('aria-label')
- }
+ const test = Array.from(data).find(p=>p.firstElementChild?.textContent === 'RSS')
+ $('#map-rss-line').hidden = !test
+ $('#map-rss').textContent = test ? test.lastChild.textContent : ''
+ if(atlas)atlas.sync()
 }
 function visitDistrict(group, site) {
  for (const b of viewButtons) b.setAttribute('aria-pressed',String(b.dataset.group===group))
@@ -61,11 +51,20 @@ function visitDistrict(group, site) {
  selectedSite = site || (selectedSite.hidden ? siteCards.find(c=>!c.hidden) : selectedSite)
  updateLocator()
 }
-for (const b of viewButtons) b.onclick=()=>visitDistrict(b.dataset.group)
-for (const zone of zones) zone.addEventListener('click',e=>{
- const btn = e.target.closest('button')
- if (btn) visitDistrict(zone.dataset.area,btn.dataset.site ? document.getElementById(btn.dataset.site) : null)
+for (const b of viewButtons) b.onclick=()=>{
+ visitDistrict(b.dataset.group)
+ atlas.filter(siteCards.indexOf(selectedSite))
+}
+atlas=mountAtlas({
+ english:()=>en,
+ name:i=>siteCards[i].querySelector('img').alt,
+ select:i=>{
+  const card=siteCards[i]
+  if (card.hidden) visitDistrict('all',card)
+  else {selectedSite=card;updateLocator()}
+ }
 })
+atlas.deep()
 zoomMap.onclick=()=>selectedSite.querySelector('.open').click()
 translate()
 period.onclick=()=>{
@@ -102,3 +101,37 @@ box.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(1);if(e.key==='A
 let startX
 box.addEventListener('touchstart',e=>{startX=e.touches[0].screenX},{passive:true})
 box.addEventListener('touchend',e=>{const d=e.changedTouches[0].screenX-startX;if(Math.abs(d)>55)show(d>0?-1:1)},{passive:true})
+
+// Compare the unmodified frames, loading only the current selection.
+{
+ const rows=window.jiuquanChecks, image=$('#flightShot'), menu=$('#padchoices')
+ let idx=0, phase=1
+ function flight(){
+  const rec=rows[idx], title=en?rec.en:rec.zh
+  $('#actualPad').textContent=title
+  $('#actualKK').textContent=rec.pad
+  $('#actualVAB').textContent=rec.craft
+  $('#actualModel').textContent=rec.model
+  $('#actualGain').textContent='+'+rec.delta+' m'
+  image.alt=title+' · '+(en?['On pad','Liftoff']:['分级前','离架后'])[phase]
+  const path=rec.png[phase]
+  if(image.getAttribute('src')!==path) image.src=path
+  image.parentNode.href=path
+  ;[...menu.children].forEach((el,i)=>{
+   el.setAttribute('aria-pressed',String(i===idx))
+   el.title=en?rows[i].en:rows[i].zh
+  })
+  $$('.twophases button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===phase)))
+ }
+ rows.forEach((rec,i)=>{
+  const button=document.createElement('button')
+  button.type='button'
+  button.textContent=({9401:'603',120:'LC-120',ZQ2:'ZQ-2',ZQ3:'ZQ-3',LJ1:'LJ-1','12A':'CZ-12A'})[rec.k]||rec.k
+  button.onclick=()=>{idx=i;flight()}
+  menu.appendChild(button)
+ })
+ $$('.twophases button').forEach((el,i)=>el.onclick=()=>{phase=i;flight()})
+ language.addEventListener('click',flight)
+ window.addEventListener('hashchange',flight)
+ flight()
+}

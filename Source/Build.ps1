@@ -10,4 +10,18 @@ $shared=@("/nologo","/target:library","/optimize+","/reference:$managed\Assembly
 if ($LASTEXITCODE -ne 0) { throw "Night build failed" }
 & $csc @shared "/reference:$managed\UnityEngine.AnimationModule.dll" "/reference:$managed\UnityEngine.UI.dll" "/out:$dir\JiuquanVAB.dll" "$PSScriptRoot\JQPadController.cs"
 if ($LASTEXITCODE -ne 0) { throw "VAB build failed" }
-Get-FileHash -LiteralPath "$dir\JiuquanNight.dll","$dir\JiuquanVAB.dll"
+function Get-JiuquanFileDigest {
+  param([Parameter(Mandatory=$true)][string]$FilePath)
+  $algorithm = [System.Security.Cryptography.SHA256]::Create()
+  try {
+    $stream = [System.IO.File]::OpenRead($FilePath)
+    try {
+      return [System.BitConverter]::ToString($algorithm.ComputeHash($stream)).Replace("-", "")
+    }
+    finally { $stream.Dispose() }
+  }
+  finally { $algorithm.Dispose() }
+}
+foreach ($filePath in @("$dir\JiuquanNight.dll","$dir\JiuquanVAB.dll")) {
+  Write-Output ("{0}  {1}" -f (Get-JiuquanFileDigest -FilePath $filePath), $filePath)
+}

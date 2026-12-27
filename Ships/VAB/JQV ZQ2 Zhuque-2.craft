@@ -1,6 +1,6 @@
 ship = JQV ZQ2 Zhuque-2
 version = 1.12.5
-description = 酒泉 ZQ2 | 朱雀二号 | 在 KK 场景中点击塔架开关。确认避让后分级。
+description = 酒泉 ZQ2 | 朱雀二号 | 在 KK 场景中点击塔架开关。确认避让后分级。 | 先全油门点火，待推力稳定后再分级解锁。Full throttle, stage to ignite, then stage again at full thrust.
 type = VAB
 size = 12,58,35
 steamPublishedFileId = 0
@@ -4829,11 +4829,11 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 3
+	istg = 4
 	resPri = 0
 	dstg = 1
 	sidx = 0
-	sqor = 3
+	sqor = 4
 	sepI = 2
 	attm = 0
 	sameVesselCollision = False
@@ -5414,7 +5414,7 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 3
+	istg = 4
 	resPri = 0
 	dstg = 1
 	sidx = -1
@@ -5619,7 +5619,7 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 3
+	istg = 4
 	resPri = 0
 	dstg = 1
 	sidx = -1
@@ -5824,7 +5824,7 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 3
+	istg = 4
 	resPri = 0
 	dstg = 1
 	sidx = -1
@@ -6029,7 +6029,7 @@ PART
 	symMethod = Radial
 	autostrutMode = Off
 	rigidAttachment = False
-	istg = 3
+	istg = 4
 	resPri = 0
 	dstg = 1
 	sidx = -1

@@ -32,12 +32,20 @@ try{
  await import('https://js.arcgis.com/5.2/embeddable-components/')
  await customElements.whenDefined('arcgis-embedded-map')
  await el.componentOnReady()
- // A ready component may still be waiting for its web map and tiles.
+ // A blocked tile still creates a resource timing record with status 0.
+ // Allow the map to retry, and let the parent handle a stalled connection.
+ let failedSince=0
  const probe=()=>{
   if(finished)return
-  const loaded=performance.getEntriesByType('resource').some(r=>r.name.includes('/tile/')&&r.duration>0&&(!r.responseStatus||r.responseStatus<400))
-  if(loaded)notify('ready')
-  else setTimeout(probe,250)
+  const tiles=performance.getEntriesByType('resource').filter(r=>r.name.includes('/tile/'))
+  const good=tiles.filter(r=>r.responseStatus>=200&&r.responseStatus<300||r.responseStatus===304||r.decodedBodySize>0)
+  if(new Set(good.map(r=>r.name)).size>=3){notify('ready');return}
+  const now=performance.now()
+  if(tiles.length>=4&&!good.length){
+   if(!failedSince)failedSince=now
+   if(now-failedSince>6500){notify('error');return}
+  }else failedSince=0
+  setTimeout(probe,250)
  }
  probe()
 }catch{notify('error')}
